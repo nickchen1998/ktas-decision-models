@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 模型權重
+*.gguf
+*.safetensors
+
+# 金鑰與環境變數
+.env
+.env.*
+
+.DS_Store

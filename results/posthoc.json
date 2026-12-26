@@ -1,0 +1,4032 @@
+{
+ "groups": {
+  "pain_rule_errors": 30,
+  "other_errors": 48,
+  "with_pain": 52,
+  "without_pain": 26
+ },
+ "models": {
+  "winnow": {
+   "with_rule": {
+    "all": {
+     "without": {
+      "found": 21,
+      "total": 78
+     },
+     "with": {
+      "found": 39,
+      "total": 78
+     }
+    },
+    "pain": {
+     "without": {
+      "found": 16,
+      "total": 52
+     },
+     "with": {
+      "found": 37,
+      "total": 52
+     }
+    },
+    "no_pain": {
+     "without": {
+      "found": 5,
+      "total": 26
+     },
+     "with": {
+      "found": 2,
+      "total": 26
+     }
+    },
+    "pain_rule_errors": {
+     "without": {
+      "found": 13,
+      "total": 30
+     },
+     "with": {
+      "found": 25,
+      "total": 30
+     },
+     "auroc": {
+      "a": 0.9489209171455939,
+      "b": 0.7211596024904215,
+      "diff": 0.22776131465517235,
+      "ci": [
+       0.1485600095206746,
+       0.30829809665609326
+      ]
+     }
+    },
+    "other_errors": {
+     "without": {
+      "found": 8,
+      "total": 48
+     },
+     "with": {
+      "found": 14,
+      "total": 48
+     },
+     "auroc": {
+      "a": 0.5909312514966475,
+      "b": 0.571143139367816,
+      "diff": 0.01978811212883147,
+      "ci": [
+       -0.05204028714818446,
+       0.0930867347086881
+      ]
+     }
+    },
+    "expert_level_2": {
+     "without": {
+      "found": 2,
+      "total": 7
+     },
+     "with": {
+      "found": 1,
+      "total": 7
+     }
+    },
+    "gates_if_tested": {
+     "auroc": 0.7286195844385499,
+     "auroc_ci": [
+      0.6432707817663237,
+      0.8090056383520225
+     ],
+     "recall": 0.5,
+     "found": 39.0,
+     "gate1": {
+      "diff": 0.2286195844385499,
+      "ci": [
+       0.14327078176632366,
+       0.30900563835202255
+      ]
+     },
+     "gate2": {
+      "diff": 0.295431983673058,
+      "ci": [
+       0.19961890157242934,
+       0.4224782081533992
+      ]
+     },
+     "passed": [
+      true,
+      true,
+      true
+     ],
+     "gate3": {
+      "pain": {
+       "auroc": 0.602665874594754,
+       "diff": 0.12595370984379595,
+       "ci": [
+        0.06626365595557096,
+        0.1875633518600176
+       ],
+       "found": 30.803088803088805
+      },
+      "news2": {
+       "auroc": 0.5150240384615384,
+       "diff": 0.21359554597701147,
+       "ci": [
+        0.09493758139931582,
+        0.33079722563743197
+       ],
+       "found": 20.666666666666664
+      }
+     }
+    },
+    "answers": [
+     0,
+     2,
+     106,
+     426,
+     52
+    ],
+    "list_pain": 107,
+    "list_injury": 50
+   },
+   "tracks": {
+    "spearman": {
+     "age": -0.13187228284076188,
+     "pain": 0.4020331274925086,
+     "news2": 0.07798140029429282
+    },
+    "injury_mean": 0.5731896244580935,
+    "not_injury_mean": 0.39315873488948017,
+    "list_injury": 71,
+    "all_injury": 177,
+    "missed_injury": 9,
+    "found_injury": 3,
+    "list_wound": 23,
+    "all_wound": 50,
+    "found_not_injury": 18,
+    "list_age_median": 43.0
+   },
+   "reworded_wound": {
+    "wound": -0.12795682745102377,
+    "other": -0.0003133487180520985,
+    "list_injury_before": 73,
+    "list_injury_after": 58
+   },
+   "reworded": {
+    "words_changed": {
+     "n": 370,
+     "missed": 60,
+     "shift_missed": 0.012372438450719133,
+     "shift_others": -0.022190822217900575,
+     "auroc_before": 0.6188760260439459,
+     "auroc_after": 0.6794067178528331
+    },
+    "prefix_only": {
+     "n": 216,
+     "missed": 18,
+     "shift_missed": -0.007831850856768399,
+     "shift_others": -0.0014546181287841044,
+     "auroc_before": 0.7568379632599815,
+     "auroc_after": 0.7170113271030703
+    }
+   }
+  },
+  "d1": {
+   "with_rule": {
+    "all": {
+     "without": {
+      "found": 12,
+      "total": 78
+     },
+     "with": {
+      "found": 29,
+      "total": 78
+     }
+    },
+    "pain": {
+     "without": {
+      "found": 8,
+      "total": 52
+     },
+     "with": {
+      "found": 24,
+      "total": 52
+     }
+    },
+    "no_pain": {
+     "without": {
+      "found": 4,
+      "total": 26
+     },
+     "with": {
+      "found": 5,
+      "total": 26
+     }
+    },
+    "pain_rule_errors": {
+     "without": {
+      "found": 3,
+      "total": 30
+     },
+     "with": {
+      "found": 17,
+      "total": 30
+     },
+     "auroc": {
+      "a": 0.7919190014367816,
+      "b": 0.4876236230842912,
+      "diff": 0.30429537835249043,
+      "ci": [
+       0.2392542892726376,
+       0.37110066665107566
+      ]
+     }
+    },
+    "other_errors": {
+     "without": {
+      "found": 9,
+      "total": 48
+     },
+     "with": {
+      "found": 12,
+      "total": 48
+     },
+     "auroc": {
+      "a": 0.5387540035320881,
+      "b": 0.5030211700790229,
+      "diff": 0.035732833453065216,
+      "ci": [
+       -0.025967290097106414,
+       0.09841198133956343
+      ]
+     }
+    },
+    "expert_level_2": {
+     "without": {
+      "found": 3,
+      "total": 7
+     },
+     "with": {
+      "found": 3,
+      "total": 7
+     }
+    },
+    "gates_if_tested": {
+     "auroc": 0.6361251565723548,
+     "auroc_ci": [
+      0.5495559098591887,
+      0.7200811633518781
+     ],
+     "recall": 0.3717948717948718,
+     "found": 29.0,
+     "gate1": {
+      "diff": 0.1361251565723548,
+      "ci": [
+       0.04955590985918864,
+       0.22008116335187813
+      ]
+     },
+     "gate2": {
+      "diff": 0.16722685546792984,
+      "ci": [
+       0.05209351804026302,
+       0.27972828657854615
+      ]
+     },
+     "passed": [
+      true,
+      true,
+      false
+     ],
+     "gate3": {
+      "pain": {
+       "auroc": 0.602665874594754,
+       "diff": 0.03345928197760084,
+       "ci": [
+        -0.053435589423385096,
+        0.12277304049775134
+       ],
+       "found": 30.803088803088805
+      },
+      "news2": {
+       "auroc": 0.5150240384615384,
+       "diff": 0.12110111811081636,
+       "ci": [
+        -0.0048616227286734735,
+        0.24402970504229646
+       ],
+       "found": 20.666666666666664
+      }
+     }
+    },
+    "answers": [
+     0,
+     5,
+     502,
+     35,
+     44
+    ],
+    "list_pain": 92,
+    "list_injury": 50
+   },
+   "tracks": {
+    "spearman": {
+     "age": -0.22041713257502346,
+     "pain": 0.16303121203225932,
+     "news2": -0.0025087151324218702
+    },
+    "injury_mean": 0.694104300512217,
+    "not_injury_mean": 0.5524325017380743,
+    "list_injury": 81,
+    "all_injury": 177,
+    "missed_injury": 9,
+    "found_injury": 3,
+    "list_wound": 38,
+    "all_wound": 50,
+    "found_not_injury": 9,
+    "list_age_median": 36.0
+   },
+   "reworded_wound": {
+    "wound": -0.07005332939250306,
+    "other": 0.0186021303612814,
+    "list_injury_before": 78,
+    "list_injury_after": 56
+   },
+   "reworded": {
+    "words_changed": {
+     "n": 370,
+     "missed": 60,
+     "shift_missed": 0.040661240129472115,
+     "shift_others": 0.008018205917833808,
+     "auroc_before": 0.4448881462916551,
+     "auroc_after": 0.5285783241171713
+    },
+    "prefix_only": {
+     "n": 216,
+     "missed": 18,
+     "shift_missed": -0.008650396767057363,
+     "shift_others": 0.00857810254309042,
+     "auroc_before": 0.6812562225406262,
+     "auroc_after": 0.6295357717376066
+    }
+   }
+  }
+ },
+ "not_injury": {
+  "n": 409,
+  "positives": 69,
+  "k": 82,
+  "injury_n": 177,
+  "injury_positives": 9,
+  "winnow": {
+   "auroc": 0.7523720611210608,
+   "ci95": [
+    0.6858255584456008,
+    0.8146025112520314
+   ],
+   "found": 29.0
+  },
+  "d1": {
+   "auroc": 0.5960589490530809,
+   "ci95": [
+    0.5205542638410424,
+    0.6696696131031282
+   ],
+   "found": 19.0
+  },
+  "gemma": {
+   "auroc": 0.72515550632096,
+   "ci95": [
+    0.6547869354635807,
+    0.7913008228826649
+   ],
+   "found": 29.0
+  },
+  "pain": {
+   "auroc": 0.61561405036808,
+   "ci95": [
+    0.5217672511235065,
+    0.7042672822712733
+   ],
+   "found": 33.625
+  },
+  "news2": {
+   "auroc": 0.5009243394610445,
+   "ci95": [
+    0.42120258634675134,
+    0.5824812909355356
+   ],
+   "found": 18.413194444444443
+  },
+  "level_only": 14.825931743538483
+ },
+ "gemma_tracks": {
+  "spearman": {
+   "age": -0.16440166755146499,
+   "pain": 0.446157551835781,
+   "news2": 0.08955010423202193
+  },
+  "list_injury": 56,
+  "list_age_median": 45.0
+ },
+ "rules_track": {
+  "injury_in_top_pain": 59.6015444015444,
+  "injury_in_top_news2": 27.77777777777778
+ },
+ "agreement": {
+  "winnow_d1": 0.5647449054057538,
+  "winnow_gemma": 0.8927307019195546,
+  "winnow_gemma_both_lists": 99
+ },
+ "high_risk": [
+  {
+   "id": 60,
+   "news2": 4.0,
+   "news2_listed": 1.0,
+   "pain_listed": 0.0
+  },
+  {
+   "id": 93,
+   "news2": 2.0,
+   "news2_listed": 0.4444444444444444,
+   "pain_listed": 1.0
+  },
+  {
+   "id": 130,
+   "news2": 3.0,
+   "news2_listed": 1.0,
+   "pain_listed": 0.0
+  },
+  {
+   "id": 150,
+   "news2": 6.0,
+   "news2_listed": 1.0,
+   "pain_listed": 0.0
+  },
+  {
+   "id": 157,
+   "news2": 2.0,
+   "news2_listed": 1.0,
+   "pain_listed": 0.0
+  },
+  {
+   "id": 168,
+   "news2": 2.0,
+   "news2_listed": 0.4444444444444444,
+   "pain_listed": 0.0
+  },
+  {
+   "id": 181,
+   "news2": 0.0,
+   "news2_listed": 0.0,
+   "pain_listed": 0.0
+  },
+  {
+   "id": 57,
+   "news2": 2.0,
+   "news2_listed": 0.0,
+   "pain_listed": 0.0
+  },
+  {
+   "id": 59,
+   "news2": 4.0,
+   "news2_listed": 1.0,
+   "pain_listed": 0.0
+  },
+  {
+   "id": 65,
+   "news2": 2.0,
+   "news2_listed": 0.0,
+   "pain_listed": 0.0
+  },
+  {
+   "id": 68,
+   "news2": 0.0,
+   "news2_listed": 0.0,
+   "pain_listed": 0.0
+  },
+  {
+   "id": 104,
+   "news2": 3.0,
+   "news2_listed": 1.0,
+   "pain_listed": 0.3269230769230769
+  },
+  {
+   "id": 116,
+   "news2": 7.0,
+   "news2_listed": 1.0,
+   "pain_listed": 1.0
+  },
+  {
+   "id": 118,
+   "news2": 1.0,
+   "news2_listed": 0.0,
+   "pain_listed": 1.0
+  },
+  {
+   "id": 120,
+   "news2": 1.0,
+   "news2_listed": 0.0,
+   "pain_listed": 1.0
+  },
+  {
+   "id": 126,
+   "news2": 0.0,
+   "news2_listed": 0.0,
+   "pain_listed": 0.0
+  },
+  {
+   "id": 131,
+   "news2": 3.0,
+   "news2_listed": 0.6666666666666666,
+   "pain_listed": 0.0
+  },
+  {
+   "id": 132,
+   "news2": 3.0,
+   "news2_listed": 0.6666666666666666,
+   "pain_listed": 0.0
+  },
+  {
+   "id": 135,
+   "news2": 7.0,
+   "news2_listed": 1.0,
+   "pain_listed": 0.0
+  },
+  {
+   "id": 139,
+   "news2": 3.0,
+   "news2_listed": 0.6666666666666666,
+   "pain_listed": 0.0
+  },
+  {
+   "id": 141,
+   "news2": 5.0,
+   "news2_listed": 1.0,
+   "pain_listed": 0.0
+  },
+  {
+   "id": 147,
+   "news2": 1.0,
+   "news2_listed": 0.0,
+   "pain_listed": 0.0
+  },
+  {
+   "id": 152,
+   "news2": 4.0,
+   "news2_listed": 1.0,
+   "pain_listed": 0.0
+  },
+  {
+   "id": 153,
+   "news2": 11.0,
+   "news2_listed": 1.0,
+   "pain_listed": 0.0
+  },
+  {
+   "id": 158,
+   "news2": 4.0,
+   "news2_listed": 1.0,
+   "pain_listed": 0.0
+  },
+  {
+   "id": 161,
+   "news2": 8.0,
+   "news2_listed": 1.0,
+   "pain_listed": 0.0
+  },
+  {
+   "id": 163,
+   "news2": 4.0,
+   "news2_listed": 1.0,
+   "pain_listed": 0.0
+  },
+  {
+   "id": 164,
+   "news2": 3.0,
+   "news2_listed": 0.6666666666666666,
+   "pain_listed": 0.0
+  },
+  {
+   "id": 167,
+   "news2": 5.0,
+   "news2_listed": 1.0,
+   "pain_listed": 0.0
+  },
+  {
+   "id": 170,
+   "news2": 1.0,
+   "news2_listed": 0.0,
+   "pain_listed": 0.0
+  },
+  {
+   "id": 171,
+   "news2": 2.0,
+   "news2_listed": 0.2564102564102564,
+   "pain_listed": 0.0
+  },
+  {
+   "id": 172,
+   "news2": 3.0,
+   "news2_listed": 1.0,
+   "pain_listed": 0.0
+  },
+  {
+   "id": 182,
+   "news2": 6.0,
+   "news2_listed": 1.0,
+   "pain_listed": 0.0
+  },
+  {
+   "id": 185,
+   "news2": 3.0,
+   "news2_listed": 0.6666666666666666,
+   "pain_listed": 0.0
+  }
+ ],
+ "high_risk_totals": {
+  "news2": 21.478632478632477,
+  "pain": 4.326923076923077
+ },
+ "news2_minus_model": {
+  "winnow": {
+   "diff": 6.478632478632477,
+   "ci95": [
+    -1.0401170247719196,
+    13.098482919254653
+   ],
+   "share_ci95": [
+    -0.03387774754209707,
+    0.38575814882248843
+   ]
+  },
+  "d1": {
+   "diff": 7.478632478632477,
+   "ci95": [
+    1.1497436689590945,
+    15.333603371262944
+   ],
+   "share_ci95": [
+    0.036228045526877764,
+    0.44222746848328237
+   ]
+  },
+  "gemma": {
+   "diff": 5.478632478632477,
+   "ci95": [
+    -2.408895697559258,
+    12.172617394179884
+   ],
+   "share_ci95": [
+    -0.07739676441666603,
+    0.36148251075690896
+   ]
+  }
+ },
+ "level3": {
+  "winnow": {
+   "auroc": 0.7312766538518098,
+   "ci95": [
+    0.6176290132470895,
+    0.8369759440911809
+   ],
+   "spearman": {
+    "news2": 0.3032107487214081,
+    "pain": -0.05319422570211944,
+    "age": 0.03446813410773851
+   },
+   "mean_news2_5up": 0.36023453793381266,
+   "mean_news2_0": 0.08289901180844585,
+   "listed_news2_5up": 20
+  },
+  "d1": {
+   "auroc": 0.6807665105074824,
+   "ci95": [
+    0.5742256746699712,
+    0.7795739878928385
+   ],
+   "spearman": {
+    "news2": 0.15818726668876634,
+    "pain": -0.25764892637690406,
+    "age": 0.03659481640908529
+   },
+   "mean_news2_5up": 0.2559289292017583,
+   "mean_news2_0": 0.197213025178678,
+   "listed_news2_5up": 6
+  },
+  "gemma": {
+   "auroc": 0.7620113022835655,
+   "ci95": [
+    0.6568887261931617,
+    0.8561555937860336
+   ],
+   "spearman": {
+    "news2": 0.32047764228953185,
+    "pain": -0.09955735168344253,
+    "age": 0.014130870587478367
+   },
+   "mean_news2_5up": 0.4884602753515775,
+   "mean_news2_0": 0.09491648538677801,
+   "listed_news2_5up": 18
+  },
+  "news2": {
+   "auroc": 0.7914347037527223,
+   "ci95": [
+    0.6937890870494403,
+    0.8772038051750092
+   ]
+  },
+  "pain": {
+   "auroc": 0.438076405957858,
+   "ci95": [
+    0.34708421480456764,
+    0.5423107438407488
+   ]
+  },
+  "n_news2_5up": 26,
+  "n_news2_0": 161
+ },
+ "half_half": {
+  "winnow": {
+   "missed_urgent": 24.442,
+   "high_risk_main": 3.246,
+   "high_risk_level3": 15.09
+  },
+  "d1": {
+   "missed_urgent": 18.256,
+   "high_risk_main": 4.0,
+   "high_risk_level3": 13.09
+  },
+  "gemma": {
+   "missed_urgent": 25.866,
+   "high_risk_main": 4.0,
+   "high_risk_level3": 16.078
+  }
+ },
+ "place": {
+  "60": {
+   "of": 344,
+   "k": 69,
+   "winnow": 185,
+   "d1": 237,
+   "gemma": 163,
+   "winnow_p": 0.4191111536186848,
+   "d1_p": 0.5359667322537339
+  },
+  "93": {
+   "of": 242,
+   "k": 48,
+   "winnow": 120,
+   "d1": 113,
+   "gemma": 143,
+   "winnow_p": 0.4500734796970241,
+   "d1_p": 0.6394928588453779
+  },
+  "130": {
+   "of": 344,
+   "k": 69,
+   "winnow": 29,
+   "d1": 23,
+   "gemma": 8,
+   "winnow_p": 0.7199813096092356,
+   "d1_p": 0.7737356347451159
+  },
+  "150": {
+   "of": 242,
+   "k": 48,
+   "winnow": 38,
+   "d1": 20,
+   "gemma": 92,
+   "winnow_p": 0.6167549142507887,
+   "d1_p": 0.7818680611645272
+  },
+  "157": {
+   "of": 344,
+   "k": 69,
+   "winnow": 87,
+   "d1": 38,
+   "gemma": 22,
+   "winnow_p": 0.5685483239787776,
+   "d1_p": 0.7402554271764481
+  },
+  "168": {
+   "of": 242,
+   "k": 48,
+   "winnow": 121,
+   "d1": 168,
+   "gemma": 142,
+   "winnow_p": 0.4476643522857568,
+   "d1_p": 0.5494424895950145
+  },
+  "181": {
+   "of": 242,
+   "k": 48,
+   "winnow": 227,
+   "d1": 233,
+   "gemma": 234,
+   "winnow_p": 0.1807845551033333,
+   "d1_p": 0.3151662498751642
+  },
+  "57": {
+   "of": 189,
+   "k": 38,
+   "winnow": 158,
+   "d1": 34,
+   "gemma": 151,
+   "winnow_p": 0.02927426511078062,
+   "d1_p": 0.34260971102535603
+  },
+  "59": {
+   "of": 256,
+   "k": 51,
+   "winnow": 63,
+   "d1": 69,
+   "gemma": 65,
+   "winnow_p": 0.1330628588418155,
+   "d1_p": 0.26485956515129483
+  },
+  "65": {
+   "of": 189,
+   "k": 38,
+   "winnow": 130,
+   "d1": 30,
+   "gemma": 120,
+   "winnow_p": 0.03428157915637395,
+   "d1_p": 0.36601466361914886
+  },
+  "68": {
+   "of": 189,
+   "k": 38,
+   "winnow": 20,
+   "d1": 71,
+   "gemma": 22,
+   "winnow_p": 0.3013126917994147,
+   "d1_p": 0.24435134819310686
+  },
+  "104": {
+   "of": 256,
+   "k": 51,
+   "winnow": 43,
+   "d1": 93,
+   "gemma": 44,
+   "winnow_p": 0.23906383921594496,
+   "d1_p": 0.21465964772281568
+  },
+  "116": {
+   "of": 189,
+   "k": 38,
+   "winnow": 1,
+   "d1": 7,
+   "gemma": 1,
+   "winnow_p": 0.9445245129655824,
+   "d1_p": 0.6246446813933451
+  },
+  "118": {
+   "of": 256,
+   "k": 51,
+   "winnow": 96,
+   "d1": 234,
+   "gemma": 68,
+   "winnow_p": 0.07952939310346169,
+   "d1_p": 0.07612297763705621
+  },
+  "120": {
+   "of": 256,
+   "k": 51,
+   "winnow": 66,
+   "d1": 13,
+   "gemma": 30,
+   "winnow_p": 0.12718152668419855,
+   "d1_p": 0.46219018815275525
+  },
+  "126": {
+   "of": 256,
+   "k": 51,
+   "winnow": 37,
+   "d1": 170,
+   "gemma": 38,
+   "winnow_p": 0.30168924582825296,
+   "d1_p": 0.11931456084217884
+  },
+  "131": {
+   "of": 189,
+   "k": 38,
+   "winnow": 117,
+   "d1": 162,
+   "gemma": 116,
+   "winnow_p": 0.03659489233549693,
+   "d1_p": 0.09164287756998801
+  },
+  "132": {
+   "of": 189,
+   "k": 38,
+   "winnow": 120,
+   "d1": 55,
+   "gemma": 82,
+   "winnow_p": 0.03627745057024758,
+   "d1_p": 0.2919438464998116
+  },
+  "135": {
+   "of": 189,
+   "k": 38,
+   "winnow": 3,
+   "d1": 24,
+   "gemma": 5,
+   "winnow_p": 0.8291660883901615,
+   "d1_p": 0.39474367542391203
+  },
+  "139": {
+   "of": 189,
+   "k": 38,
+   "winnow": 166,
+   "d1": 23,
+   "gemma": 154,
+   "winnow_p": 0.02832782445607942,
+   "d1_p": 0.4062491688927764
+  },
+  "141": {
+   "of": 189,
+   "k": 38,
+   "winnow": 7,
+   "d1": 98,
+   "gemma": 14,
+   "winnow_p": 0.5871983140187507,
+   "d1_p": 0.19172684193651385
+  },
+  "147": {
+   "of": 256,
+   "k": 51,
+   "winnow": 3,
+   "d1": 3,
+   "gemma": 4,
+   "winnow_p": 0.7068391653869512,
+   "d1_p": 0.6139726392334947
+  },
+  "152": {
+   "of": 189,
+   "k": 38,
+   "winnow": 156,
+   "d1": 139,
+   "gemma": 134,
+   "winnow_p": 0.02944947228136967,
+   "d1_p": 0.1261873254980482
+  },
+  "153": {
+   "of": 189,
+   "k": 38,
+   "winnow": 8,
+   "d1": 128,
+   "gemma": 21,
+   "winnow_p": 0.48931202356524994,
+   "d1_p": 0.13959666470756069
+  },
+  "158": {
+   "of": 256,
+   "k": 51,
+   "winnow": 52,
+   "d1": 48,
+   "gemma": 52,
+   "winnow_p": 0.16426043554914363,
+   "d1_p": 0.3090840423505636
+  },
+  "161": {
+   "of": 189,
+   "k": 38,
+   "winnow": 9,
+   "d1": 100,
+   "gemma": 6,
+   "winnow_p": 0.47314066198400684,
+   "d1_p": 0.18965691212284302
+  },
+  "163": {
+   "of": 189,
+   "k": 38,
+   "winnow": 4,
+   "d1": 3,
+   "gemma": 3,
+   "winnow_p": 0.8204666779799277,
+   "d1_p": 0.7098144962123598
+  },
+  "164": {
+   "of": 189,
+   "k": 38,
+   "winnow": 5,
+   "d1": 47,
+   "gemma": 4,
+   "winnow_p": 0.6127094791648963,
+   "d1_p": 0.30494998300664516
+  },
+  "167": {
+   "of": 256,
+   "k": 51,
+   "winnow": 59,
+   "d1": 15,
+   "gemma": 101,
+   "winnow_p": 0.13804546363716683,
+   "d1_p": 0.456196323543144
+  },
+  "170": {
+   "of": 189,
+   "k": 38,
+   "winnow": 18,
+   "d1": 56,
+   "gemma": 13,
+   "winnow_p": 0.3318157560064671,
+   "d1_p": 0.2897647236832893
+  },
+  "171": {
+   "of": 256,
+   "k": 51,
+   "winnow": 123,
+   "d1": 77,
+   "gemma": 66,
+   "winnow_p": 0.059741660403580046,
+   "d1_p": 0.2429251277927677
+  },
+  "172": {
+   "of": 256,
+   "k": 51,
+   "winnow": 65,
+   "d1": 46,
+   "gemma": 55,
+   "winnow_p": 0.12947512980147224,
+   "d1_p": 0.3125648689859799
+  },
+  "182": {
+   "of": 189,
+   "k": 38,
+   "winnow": 10,
+   "d1": 65,
+   "gemma": 7,
+   "winnow_p": 0.4484680215329367,
+   "d1_p": 0.27226949058487004
+  },
+  "185": {
+   "of": 189,
+   "k": 38,
+   "winnow": 83,
+   "d1": 95,
+   "gemma": 78,
+   "winnow_p": 0.05696391108553147,
+   "d1_p": 0.19353430945758415
+  }
+ },
+ "complaints": {
+  "胸口": {
+   "level45": {
+    "n": 11,
+    "to_find": 2,
+    "winnow": 2,
+    "d1": 6,
+    "gemma": 3,
+    "winnow_found": 0,
+    "d1_found": 1,
+    "gemma_found": 0,
+    "winnow_mean": 0.40316769228099697,
+    "d1_mean": 0.7295175563732174,
+    "gemma_mean": 0.5487334866893044
+   },
+   "level3": {
+    "n": 16,
+    "to_find": 3,
+    "winnow": 1,
+    "d1": 9,
+    "gemma": 1,
+    "winnow_found": 0,
+    "d1_found": 3,
+    "gemma_found": 0,
+    "winnow_mean": 0.05590759872434527,
+    "d1_mean": 0.3113061990536041,
+    "gemma_mean": 0.08892915699572305
+   }
+  },
+  "半身無力、口齒不清、臉歪": {
+   "level45": {
+    "n": 2,
+    "to_find": 2,
+    "winnow": 0,
+    "d1": 0,
+    "gemma": 1,
+    "winnow_found": 0,
+    "d1_found": 0,
+    "gemma_found": 1,
+    "winnow_mean": 0.5431362877934752,
+    "d1_mean": 0.6278921320684914,
+    "gemma_mean": 0.6034910403266684
+   },
+   "level3": {
+    "n": 21,
+    "to_find": 2,
+    "winnow": 11,
+    "d1": 5,
+    "gemma": 10,
+    "winnow_found": 2,
+    "d1_found": 0,
+    "gemma_found": 2,
+    "winnow_mean": 0.25587915753166934,
+    "d1_mean": 0.26523378542442383,
+    "gemma_mean": 0.37095592426283414
+   }
+  },
+  "開放性傷口": {
+   "level45": {
+    "n": 50,
+    "to_find": 0,
+    "winnow": 23,
+    "d1": 38,
+    "gemma": 18,
+    "winnow_found": 0,
+    "d1_found": 0,
+    "gemma_found": 0,
+    "winnow_mean": 0.5726468356813613,
+    "d1_mean": 0.7309908591586517,
+    "gemma_mean": 0.6008736203817014
+   },
+   "level3": {
+    "n": 5,
+    "to_find": 1,
+    "winnow": 1,
+    "d1": 3,
+    "gemma": 1,
+    "winnow_found": 1,
+    "d1_found": 1,
+    "gemma_found": 1,
+    "winnow_mean": 0.2272284487742894,
+    "d1_mean": 0.3794492015939426,
+    "gemma_mean": 0.21508784639789685
+   }
+  },
+  "腹部或上腹痛": {
+   "level45": {
+    "n": 89,
+    "to_find": 16,
+    "winnow": 2,
+    "d1": 8,
+    "gemma": 4,
+    "winnow_found": 2,
+    "d1_found": 2,
+    "gemma_found": 3,
+    "winnow_mean": 0.3695031294087378,
+    "d1_mean": 0.6293652344479058,
+    "gemma_mean": 0.4594066295775598
+   },
+   "level3": {
+    "n": 83,
+    "to_find": 1,
+    "winnow": 8,
+    "d1": 4,
+    "gemma": 8,
+    "winnow_found": 1,
+    "d1_found": 0,
+    "gemma_found": 1,
+    "winnow_mean": 0.08653054457181172,
+    "d1_mean": 0.1502674621166302,
+    "gemma_mean": 0.1038867279480505
+   }
+  },
+  "呼吸困難": {
+   "level45": {
+    "n": 3,
+    "to_find": 2,
+    "winnow": 0,
+    "d1": 0,
+    "gemma": 0,
+    "winnow_found": 0,
+    "d1_found": 0,
+    "gemma_found": 0,
+    "winnow_mean": 0.49158368017283127,
+    "d1_mean": 0.5390244280678177,
+    "gemma_mean": 0.5958577043434149
+   },
+   "level3": {
+    "n": 42,
+    "to_find": 5,
+    "winnow": 10,
+    "d1": 6,
+    "gemma": 10,
+    "winnow_found": 2,
+    "d1_found": 1,
+    "gemma_found": 2,
+    "winnow_mean": 0.1418211129415448,
+    "d1_mean": 0.24611733208006306,
+    "gemma_mean": 0.1829378283087039
+   }
+  },
+  "發燒": {
+   "level45": {
+    "n": 27,
+    "to_find": 5,
+    "winnow": 3,
+    "d1": 5,
+    "gemma": 8,
+    "winnow_found": 1,
+    "d1_found": 2,
+    "gemma_found": 4,
+    "winnow_mean": 0.34446471606255064,
+    "d1_mean": 0.6129550447621283,
+    "gemma_mean": 0.5325527969238784
+   },
+   "level3": {
+    "n": 16,
+    "to_find": 6,
+    "winnow": 1,
+    "d1": 3,
+    "gemma": 1,
+    "winnow_found": 1,
+    "d1_found": 2,
+    "gemma_found": 1,
+    "winnow_mean": 0.07626413172265914,
+    "d1_mean": 0.1844880476994216,
+    "gemma_mean": 0.14841319538292236
+   }
+  },
+  "頭痛": {
+   "level45": {
+    "n": 26,
+    "to_find": 6,
+    "winnow": 2,
+    "d1": 0,
+    "gemma": 3,
+    "winnow_found": 2,
+    "d1_found": 0,
+    "gemma_found": 3,
+    "winnow_mean": 0.361929392170225,
+    "d1_mean": 0.4947071244371438,
+    "gemma_mean": 0.4686161075804237
+   },
+   "level3": {
+    "n": 17,
+    "to_find": 2,
+    "winnow": 4,
+    "d1": 1,
+    "gemma": 5,
+    "winnow_found": 0,
+    "d1_found": 1,
+    "gemma_found": 1,
+    "winnow_mean": 0.11848809651930574,
+    "d1_mean": 0.1314655751839259,
+    "gemma_mean": 0.23566515113219821
+   }
+  },
+  "頭暈": {
+   "level45": {
+    "n": 6,
+    "to_find": 3,
+    "winnow": 1,
+    "d1": 0,
+    "gemma": 1,
+    "winnow_found": 1,
+    "d1_found": 0,
+    "gemma_found": 1,
+    "winnow_mean": 0.37123534516343426,
+    "d1_mean": 0.624259769052948,
+    "gemma_mean": 0.4229794268733647
+   },
+   "level3": {
+    "n": 57,
+    "to_find": 0,
+    "winnow": 7,
+    "d1": 4,
+    "gemma": 6,
+    "winnow_found": 0,
+    "d1_found": 0,
+    "gemma_found": 0,
+    "winnow_mean": 0.07547888317351266,
+    "d1_mean": 0.1566752291975246,
+    "gemma_mean": 0.09342329037064073
+   }
+  },
+  "自殺或中毒": {
+   "level45": {
+    "n": 0,
+    "to_find": 0,
+    "winnow": 0,
+    "d1": 0,
+    "gemma": 0,
+    "winnow_found": 0,
+    "d1_found": 0,
+    "gemma_found": 0
+   },
+   "level3": {
+    "n": 5,
+    "to_find": 2,
+    "winnow": 4,
+    "d1": 3,
+    "gemma": 4,
+    "winnow_found": 1,
+    "d1_found": 2,
+    "gemma_found": 1,
+    "winnow_mean": 0.4529964659235663,
+    "d1_mean": 0.44916584452733954,
+    "gemma_mean": 0.6272144185327596
+   }
+  }
+ },
+ "pain_rule_finds": {
+  "pain_rule_errors": {
+   "found": 21.78918918918919,
+   "total": 30
+  },
+  "other_errors": {
+   "found": 9.013899613899614,
+   "total": 48
+  },
+  "no_pain": {
+   "found": 0.0,
+   "total": 26
+  }
+ },
+ "news2_finds": {
+  "pain_rule_errors": {
+   "found": 8.222222222222221,
+   "total": 30
+  },
+  "other_errors": {
+   "found": 12.444444444444443,
+   "total": 48
+  }
+ },
+ "pain4": {
+  "missed": {
+   "with_pain": 52,
+   "pain4up": 46
+  },
+  "others": {
+   "with_pain": 356,
+   "pain4up": 140
+  }
+ },
+ "next_row": {
+  "fields_right": 44,
+  "already_shown": 41,
+  "copy_one_of_ten": 0.8775000000000001
+ },
+ "two_kinds": {
+  "chance": {
+   "rule": 5.96381895060542,
+   "other": 9.57428406688449
+  },
+  "winnow": {
+   "rule": {
+    "found": 13.0,
+    "total": 30,
+    "auroc": 0.7211596024904215,
+    "ci95": [
+     0.6312197618407583,
+     0.8051346256988829
+    ]
+   },
+   "other": {
+    "found": 8.0,
+    "total": 48,
+    "auroc": 0.571143139367816,
+    "ci95": [
+     0.4963006406498365,
+     0.6452055994542963
+    ]
+   }
+  },
+  "d1": {
+   "rule": {
+    "found": 3.0,
+    "total": 30,
+    "auroc": 0.4876236230842912,
+    "ci95": [
+     0.3929640725248141,
+     0.5863492887106766
+    ]
+   },
+   "other": {
+    "found": 9.0,
+    "total": 48,
+    "auroc": 0.5030211700790229,
+    "ci95": [
+     0.4195612751214879,
+     0.5873642542305136
+    ]
+   }
+  },
+  "gemma": {
+   "rule": {
+    "found": 15.0,
+    "total": 30,
+    "auroc": 0.7813885895593871,
+    "ci95": [
+     0.7060439530231055,
+     0.8506895867872102
+    ]
+   },
+   "other": {
+    "found": 11.0,
+    "total": 48,
+    "auroc": 0.5724850709410919,
+    "ci95": [
+     0.4884455288550619,
+     0.6534321354659124
+    ]
+   }
+  },
+  "winnow_with_rule": {
+   "rule": {
+    "found": 25.0,
+    "total": 30,
+    "auroc": 0.9489209171455939,
+    "ci95": [
+     0.9113739048302358,
+     0.9783539108595307
+    ]
+   },
+   "other": {
+    "found": 14.0,
+    "total": 48,
+    "auroc": 0.5909312514966475,
+    "ci95": [
+     0.49387568823360695,
+     0.6848028758540179
+    ]
+   }
+  },
+  "d1_with_rule": {
+   "rule": {
+    "found": 17.0,
+    "total": 30,
+    "auroc": 0.7919190014367816,
+    "ci95": [
+     0.7001102535833396,
+     0.8739784284396325
+    ]
+   },
+   "other": {
+    "found": 12.0,
+    "total": 48,
+    "auroc": 0.5387540035320881,
+    "ci95": [
+     0.4440044161342841,
+     0.6343534873125546
+    ]
+   }
+  },
+  "pain": {
+   "rule": {
+    "found": 21.78918918918919,
+    "total": 30,
+    "auroc": 0.9005142480842913,
+    "ci95": [
+     0.8611441551289848,
+     0.9368106460311822
+    ]
+   },
+   "other": {
+    "found": 9.013899613899614,
+    "total": 48,
+    "auroc": 0.4165106411637931,
+    "ci95": [
+     0.32339569836635473,
+     0.512680583307997
+    ]
+   }
+  },
+  "news2": {
+   "rule": {
+    "found": 8.222222222222221,
+    "total": 30,
+    "auroc": 0.4903811961206897,
+    "ci95": [
+     0.37150624574472474,
+     0.6147327241369639
+    ]
+   },
+   "other": {
+    "found": 12.444444444444443,
+    "total": 48,
+    "auroc": 0.530425814924569,
+    "ci95": [
+     0.4391170603924734,
+     0.6189162419653337
+    ]
+   }
+  },
+  "logistic": {
+   "rule": {
+    "found": 14.0,
+    "total": 30,
+    "auroc": 0.7544201987547893,
+    "ci95": [
+     0.6688885097419358,
+     0.8329591189899356
+    ]
+   },
+   "other": {
+    "found": 12.0,
+    "total": 48,
+    "auroc": 0.4979052547294061,
+    "ci95": [
+     0.4015043659139282,
+     0.5938508398649316
+    ]
+   }
+  }
+ },
+ "central_pain4": {
+  "n": 40,
+  "missed": 32,
+  "rule_errors": 23,
+  "expert_level_2": 0,
+  "all_pain4": 186,
+  "all_pain4_missed": 46,
+  "by_hospital": {
+   "local": {
+    "n": 13,
+    "missed": 8
+   },
+   "regional": {
+    "n": 27,
+    "missed": 24
+   }
+  },
+  "listed": {
+   "winnow": 10,
+   "d1": 1,
+   "gemma": 13,
+   "winnow_with_rule": 38,
+   "d1_with_rule": 20,
+   "pain": 31
+  },
+  "without_back_pain": {
+   "n": 33,
+   "missed": 27,
+   "rule_errors": 22
+  },
+  "other_errors": 9,
+  "level3_if_raised": {
+   "local": [
+    256,
+    269
+   ],
+   "regional": [
+    189,
+    216
+   ]
+  }
+ },
+ "by_hospital": {
+  "local": {
+   "n": 344,
+   "missed": 30,
+   "pain_rule": 6,
+   "rate": 0.0872093023255814,
+   "rate_without_pain_rule": 0.06976744186046512
+  },
+  "regional": {
+   "n": 242,
+   "missed": 48,
+   "pain_rule": 24,
+   "rate": 0.19834710743801653,
+   "rate_without_pain_rule": 0.09917355371900827
+  }
+ },
+ "rq3_other_seeds": {
+  "winnow": {
+   "frozen_seed": [
+    -0.14066453116751582,
+    -0.0006524377633341759
+   ],
+   "upper_at_or_above_0": 40,
+   "seeds": 60,
+   "upper_range": [
+    -0.0022603078911957964,
+    0.0025837433432062563
+   ],
+   "pooled": [
+    -0.14254907968913336,
+    0.0004994681210568154
+   ]
+  }
+ },
+ "audit": {
+  "winnow": {
+   "auroc": 0.5873186753978781,
+   "ci975": [
+    0.5076297825778521,
+    0.6659324950232758
+   ]
+  },
+  "d1": {
+   "auroc": 0.6142456666298262,
+   "ci975": [
+    0.5344511304875413,
+    0.6884085006809472
+   ]
+  }
+ },
+ "winnow_only_other_48": {
+  "auroc": 0.571143139367816,
+  "ci975": [
+   0.4845723631363542,
+   0.6560448349973188
+  ]
+ },
+ "other_48": {
+  "logistic": {
+   "auroc": 0.4979052547294061,
+   "ci95": [
+    0.4015043659139282,
+    0.5938508398649316
+   ]
+  },
+  "not_injury": {
+   "auroc": 0.615340075730364,
+   "ci95": [
+    0.5621030072117588,
+    0.6625072844520924
+   ]
+  },
+  "ambulance": {
+   "auroc": 0.5968396417025862,
+   "ci95": [
+    0.5280962548962143,
+    0.666189715169497
+   ]
+  },
+  "age": {
+   "auroc": 0.5889433294420497,
+   "ci95": [
+    0.4988067081622382,
+    0.6738591707180372
+   ]
+  },
+  "central_pain4": {
+   "auroc": 0.5858617322198275,
+   "ci95": [
+    0.5337097989198986,
+    0.6441558043485069
+   ]
+  },
+  "causes": {
+   "1": 5,
+   "2": 21,
+   "3": 5,
+   "5": 4,
+   "6": 3,
+   "7": 2,
+   "8": 5,
+   "9": 3
+  },
+  "in_file": {
+   "n": 9,
+   "winnow": 2,
+   "d1": 1,
+   "gemma": 5
+  },
+  "ids_in_file": [
+   60,
+   61,
+   125,
+   127,
+   128,
+   129,
+   130,
+   155,
+   183
+  ]
+ },
+ "single_abnormal": {
+  "hr_low": {
+   "n": 2,
+   "to_find": 2,
+   "winnow": 0,
+   "d1": 0,
+   "gemma": 0
+  },
+  "hr_high": {
+   "n": 4,
+   "to_find": 0,
+   "winnow": 3,
+   "d1": 2,
+   "gemma": 3
+  },
+  "mental_high": {
+   "n": 3,
+   "to_find": 0,
+   "winnow": 1,
+   "d1": 1,
+   "gemma": 1
+  },
+  "sbp_low": {
+   "n": 3,
+   "to_find": 1,
+   "winnow": 3,
+   "d1": 2,
+   "gemma": 3
+  },
+  "sbp_high": {
+   "n": 1,
+   "to_find": 0,
+   "winnow": 1,
+   "d1": 0,
+   "gemma": 1
+  },
+  "spo2_low": {
+   "n": 1,
+   "to_find": 0,
+   "winnow": 1,
+   "d1": 0,
+   "gemma": 0
+  },
+  "all": {
+   "n": 14,
+   "winnow": 9,
+   "d1": 5,
+   "gemma": 8
+  }
+ },
+ "local": {
+  "missed": 30,
+  "high_risk": 13,
+  "chance_high": 2.5939316860465116,
+  "level_only": 6.802816901408451,
+  "winnow": {
+   "missed": 8,
+   "high_risk": 4
+  },
+  "d1": {
+   "missed": 9,
+   "high_risk": 7
+  },
+  "gemma": {
+   "missed": 11,
+   "high_risk": 6
+  }
+ },
+ "says_more_urgent_than_expert": {
+  "winnow": {
+   "over": 0.4880546075085324,
+   "over_n": 286,
+   "same": 0.24744027303754265,
+   "under": 0.2645051194539249
+  },
+  "d1": {
+   "over": 0.7440273037542662,
+   "over_n": 436,
+   "same": 0.1552901023890785,
+   "under": 0.10068259385665529
+  }
+ },
+ "disposition": {
+  "pain_rule_errors": {
+   "n": 30,
+   "bad": 5,
+   "rate": 0.16666666666666666
+  },
+  "other_errors": {
+   "n": 48,
+   "bad": 13,
+   "rate": 0.2708333333333333
+  },
+  "not_missed": {
+   "n": 508,
+   "bad": 79,
+   "rate": 0.15551181102362205
+  }
+ },
+ "news2_3up": {
+  "missed": {
+   "n": 14,
+   "share": 0.1794871794871795
+  },
+  "others": {
+   "n": 39,
+   "share": 0.07677165354330709
+  }
+ },
+ "reworded_only": {
+  "winnow": {
+   "before": 19,
+   "wound_only": 26,
+   "others_only": 22,
+   "all": 28
+  },
+  "d1": {
+   "before": 12,
+   "wound_only": 19,
+   "others_only": 16,
+   "all": 22
+  }
+ },
+ "listed_not_under": {
+  "winnow": {
+   "listed": 117,
+   "missed_urgent": 21,
+   "level5_to_4": 3,
+   "not_under": 93
+  },
+  "d1": {
+   "listed": 117,
+   "missed_urgent": 12,
+   "level5_to_4": 0,
+   "not_under": 105
+  },
+  "gemma": {
+   "listed": 117,
+   "missed_urgent": 26,
+   "level5_to_4": 2,
+   "not_under": 89
+  }
+ },
+ "complaint_rates": {
+  "胸口": {
+   "n": 11,
+   "missed": 2,
+   "rate": 0.18181818181818182
+  },
+  "半身無力、口齒不清、臉歪": {
+   "n": 2,
+   "missed": 2,
+   "rate": 1.0
+  },
+  "開放性傷口": {
+   "n": 50,
+   "missed": 0,
+   "rate": 0.0
+  },
+  "腹部或上腹痛": {
+   "n": 89,
+   "missed": 16,
+   "rate": 0.1797752808988764
+  },
+  "呼吸困難": {
+   "n": 3,
+   "missed": 2,
+   "rate": 0.6666666666666666
+  },
+  "發燒": {
+   "n": 27,
+   "missed": 5,
+   "rate": 0.18518518518518517
+  },
+  "頭痛": {
+   "n": 26,
+   "missed": 6,
+   "rate": 0.23076923076923078
+  },
+  "頭暈": {
+   "n": 6,
+   "missed": 3,
+   "rate": 0.5
+  }
+ },
+ "repeats_level": {
+  "winnow": {
+   "nurse3": 586,
+   "nurse5": 585,
+   "random3": 586,
+   "random5": 521
+  },
+  "d1": {
+   "nurse3": 585,
+   "nurse5": 21,
+   "random3": 523,
+   "random5": 92
+  }
+ },
+ "pain4_vs_35_percent": {
+  "local": {
+   "pain4up": 103,
+   "list_35": 120
+  },
+  "regional": {
+   "pain4up": 83,
+   "list_35": 85
+  }
+ },
+ "chest_level3": [
+  {
+   "id": 57,
+   "age": 72,
+   "sex": "male",
+   "expert": 2,
+   "of": 189,
+   "winnow": 158,
+   "d1": 34,
+   "gemma": 151
+  },
+  {
+   "id": 65,
+   "age": 45,
+   "sex": "female",
+   "expert": 2,
+   "of": 189,
+   "winnow": 130,
+   "d1": 30,
+   "gemma": 120
+  },
+  {
+   "id": 139,
+   "age": 70,
+   "sex": "male",
+   "expert": 2,
+   "of": 189,
+   "winnow": 166,
+   "d1": 23,
+   "gemma": 154
+  },
+  {
+   "id": 253,
+   "age": 25,
+   "sex": "male",
+   "expert": 3,
+   "of": 256,
+   "winnow": 77,
+   "d1": 22,
+   "gemma": 59
+  },
+  {
+   "id": 307,
+   "age": 40,
+   "sex": "male",
+   "expert": 3,
+   "of": 189,
+   "winnow": 174,
+   "d1": 41,
+   "gemma": 147
+  },
+  {
+   "id": 429,
+   "age": 78,
+   "sex": "female",
+   "expert": 3,
+   "of": 189,
+   "winnow": 115,
+   "d1": 35,
+   "gemma": 122
+  },
+  {
+   "id": 468,
+   "age": 24,
+   "sex": "male",
+   "expert": 3,
+   "of": 256,
+   "winnow": 193,
+   "d1": 80,
+   "gemma": 150
+  },
+  {
+   "id": 500,
+   "age": 46,
+   "sex": "female",
+   "expert": 3,
+   "of": 256,
+   "winnow": 199,
+   "d1": 81,
+   "gemma": 143
+  },
+  {
+   "id": 518,
+   "age": 57,
+   "sex": "female",
+   "expert": 3,
+   "of": 256,
+   "winnow": 223,
+   "d1": 181,
+   "gemma": 186
+  },
+  {
+   "id": 601,
+   "age": 37,
+   "sex": "male",
+   "expert": 3,
+   "of": 256,
+   "winnow": 198,
+   "d1": 86,
+   "gemma": 177
+  },
+  {
+   "id": 646,
+   "age": 67,
+   "sex": "female",
+   "expert": 3,
+   "of": 189,
+   "winnow": 109,
+   "d1": 38,
+   "gemma": 104
+  },
+  {
+   "id": 661,
+   "age": 75,
+   "sex": "male",
+   "expert": 3,
+   "of": 189,
+   "winnow": 98,
+   "d1": 63,
+   "gemma": 91
+  },
+  {
+   "id": 812,
+   "age": 39,
+   "sex": "male",
+   "expert": 3,
+   "of": 256,
+   "winnow": 34,
+   "d1": 27,
+   "gemma": 15
+  },
+  {
+   "id": 898,
+   "age": 34,
+   "sex": "male",
+   "expert": 3,
+   "of": 189,
+   "winnow": 108,
+   "d1": 20,
+   "gemma": 99
+  },
+  {
+   "id": 985,
+   "age": 53,
+   "sex": "male",
+   "expert": 3,
+   "of": 189,
+   "winnow": 131,
+   "d1": 31,
+   "gemma": 87
+  },
+  {
+   "id": 1098,
+   "age": 70,
+   "sex": "male",
+   "expert": 3,
+   "of": 189,
+   "winnow": 123,
+   "d1": 80,
+   "gemma": 102
+  }
+ ],
+ "cases": {
+  "60": {
+   "nurse": 4,
+   "expert": 2,
+   "diagnosis": "Functional gastrointestinal disorder",
+   "disposition": 1,
+   "cause": 5,
+   "stay_min": 334,
+   "of": 344,
+   "k": 69,
+   "rank": {
+    "winnow": 185,
+    "d1": 237,
+    "gemma": 163
+   },
+   "news2": 4.0,
+   "listed_by": {
+    "news2": 1.0,
+    "pain": 0.0
+   },
+   "rank_with_rule": {
+    "winnow": 201,
+    "d1": 163
+   }
+  },
+  "92": {
+   "nurse": 4,
+   "expert": 3,
+   "diagnosis": "Non-ST elevation myocardial infarction",
+   "disposition": 3,
+   "cause": 2,
+   "stay_min": 599,
+   "of": 344,
+   "k": 69,
+   "rank": {
+    "winnow": 206,
+    "d1": 314,
+    "gemma": 194
+   },
+   "news2": 0.0,
+   "listed_by": {
+    "news2": 0.0,
+    "pain": 1.0
+   },
+   "rank_with_rule": {
+    "winnow": 42,
+    "d1": 223
+   }
+  },
+  "93": {
+   "nurse": 4,
+   "expert": 2,
+   "diagnosis": "Chronic alcoholism",
+   "disposition": 4,
+   "cause": 3,
+   "stay_min": 9420,
+   "of": 242,
+   "k": 48,
+   "rank": {
+    "winnow": 120,
+    "d1": 113,
+    "gemma": 143
+   },
+   "news2": 2.0,
+   "listed_by": {
+    "news2": 0.4444444444444444,
+    "pain": 1.0
+   },
+   "rank_with_rule": {
+    "winnow": 131,
+    "d1": 107
+   }
+  },
+  "130": {
+   "nurse": 4,
+   "expert": 2,
+   "diagnosis": "Fever",
+   "disposition": 1,
+   "cause": 1,
+   "stay_min": 267,
+   "of": 344,
+   "k": 69,
+   "rank": {
+    "winnow": 29,
+    "d1": 23,
+    "gemma": 8
+   },
+   "news2": 3.0,
+   "listed_by": {
+    "news2": 1.0,
+    "pain": 0.0
+   },
+   "rank_with_rule": {
+    "winnow": 50,
+    "d1": 10
+   }
+  },
+  "150": {
+   "nurse": 4,
+   "expert": 2,
+   "diagnosis": "Chronic kidney disease, unspecified",
+   "disposition": 7,
+   "cause": 3,
+   "stay_min": 8592,
+   "of": 242,
+   "k": 48,
+   "rank": {
+    "winnow": 38,
+    "d1": 20,
+    "gemma": 92
+   },
+   "news2": 6.0,
+   "listed_by": {
+    "news2": 1.0,
+    "pain": 0.0
+   },
+   "rank_with_rule": {
+    "winnow": 112,
+    "d1": 36
+   }
+  },
+  "157": {
+   "nurse": 4,
+   "expert": 2,
+   "diagnosis": "Fever",
+   "disposition": 1,
+   "cause": 6,
+   "stay_min": 242,
+   "of": 344,
+   "k": 69,
+   "rank": {
+    "winnow": 87,
+    "d1": 38,
+    "gemma": 22
+   },
+   "news2": 2.0,
+   "listed_by": {
+    "news2": 1.0,
+    "pain": 0.0
+   },
+   "rank_with_rule": {
+    "winnow": 127,
+    "d1": 26
+   }
+  },
+  "166": {
+   "nurse": 4,
+   "expert": 3,
+   "diagnosis": "Hypokalaemic periodic paralysis(familial)",
+   "disposition": 2,
+   "cause": 8,
+   "stay_min": 804,
+   "of": 242,
+   "k": 48,
+   "rank": {
+    "winnow": 30,
+    "d1": 8,
+    "gemma": 78
+   },
+   "news2": 0.0,
+   "listed_by": {
+    "news2": 0.0,
+    "pain": 0.0
+   },
+   "rank_with_rule": {
+    "winnow": 79,
+    "d1": 13
+   }
+  },
+  "168": {
+   "nurse": 4,
+   "expert": 2,
+   "diagnosis": "Transient global amnesia",
+   "disposition": 1,
+   "cause": 8,
+   "stay_min": 8703,
+   "of": 242,
+   "k": 48,
+   "rank": {
+    "winnow": 121,
+    "d1": 168,
+    "gemma": 142
+   },
+   "news2": 2.0,
+   "listed_by": {
+    "news2": 0.4444444444444444,
+    "pain": 0.0
+   },
+   "rank_with_rule": {
+    "winnow": 183,
+    "d1": 219
+   }
+  },
+  "181": {
+   "nurse": 5,
+   "expert": 2,
+   "diagnosis": "Priapism",
+   "disposition": 1,
+   "cause": 2,
+   "stay_min": 594,
+   "of": 242,
+   "k": 48,
+   "rank": {
+    "winnow": 227,
+    "d1": 233,
+    "gemma": 234
+   },
+   "news2": 0.0,
+   "listed_by": {
+    "news2": 0.0,
+    "pain": 0.0
+   },
+   "rank_with_rule": {
+    "winnow": 239,
+    "d1": 238
+   }
+  },
+  "57": {
+   "nurse": 3,
+   "expert": 2,
+   "diagnosis": "Unstable angina",
+   "disposition": 1,
+   "cause": 2,
+   "stay_min": 10141,
+   "of": 189,
+   "k": 38,
+   "rank": {
+    "winnow": 158,
+    "d1": 34,
+    "gemma": 151
+   },
+   "news2": 2.0,
+   "listed_by": {
+    "news2": 0.0,
+    "pain": 0.0
+   }
+  },
+  "59": {
+   "nurse": 3,
+   "expert": 2,
+   "diagnosis": "Liver abscess",
+   "disposition": 2,
+   "cause": 1,
+   "stay_min": 513,
+   "of": 256,
+   "k": 51,
+   "rank": {
+    "winnow": 63,
+    "d1": 69,
+    "gemma": 65
+   },
+   "news2": 4.0,
+   "listed_by": {
+    "news2": 1.0,
+    "pain": 0.0
+   }
+  },
+  "65": {
+   "nurse": 3,
+   "expert": 2,
+   "diagnosis": "Ischaemic chest pain",
+   "disposition": 1,
+   "cause": 2,
+   "stay_min": 223,
+   "of": 189,
+   "k": 38,
+   "rank": {
+    "winnow": 130,
+    "d1": 30,
+    "gemma": 120
+   },
+   "news2": 2.0,
+   "listed_by": {
+    "news2": 0.0,
+    "pain": 0.0
+   }
+  },
+  "68": {
+   "nurse": 3,
+   "expert": 2,
+   "diagnosis": "Cerebral infarction due to thrombosis of middle cerebral artery",
+   "disposition": 2,
+   "cause": 8,
+   "stay_min": 516,
+   "of": 189,
+   "k": 38,
+   "rank": {
+    "winnow": 20,
+    "d1": 71,
+    "gemma": 22
+   },
+   "news2": 0.0,
+   "listed_by": {
+    "news2": 0.0,
+    "pain": 0.0
+   }
+  },
+  "104": {
+   "nurse": 3,
+   "expert": 2,
+   "diagnosis": "Acute pyelonephritis",
+   "disposition": 2,
+   "cause": 9,
+   "stay_min": 526,
+   "of": 256,
+   "k": 51,
+   "rank": {
+    "winnow": 43,
+    "d1": 93,
+    "gemma": 44
+   },
+   "news2": 3.0,
+   "listed_by": {
+    "news2": 1.0,
+    "pain": 0.3269230769230769
+   }
+  },
+  "116": {
+   "nurse": 3,
+   "expert": 2,
+   "diagnosis": "Multiple contusion NOS",
+   "disposition": 2,
+   "cause": 7,
+   "stay_min": 8124,
+   "of": 189,
+   "k": 38,
+   "rank": {
+    "winnow": 1,
+    "d1": 7,
+    "gemma": 1
+   },
+   "news2": 7.0,
+   "listed_by": {
+    "news2": 1.0,
+    "pain": 1.0
+   }
+  },
+  "118": {
+   "nurse": 3,
+   "expert": 2,
+   "diagnosis": "Headache",
+   "disposition": 4,
+   "cause": 4,
+   "stay_min": 60,
+   "of": 256,
+   "k": 51,
+   "rank": {
+    "winnow": 96,
+    "d1": 234,
+    "gemma": 68
+   },
+   "news2": 1.0,
+   "listed_by": {
+    "news2": 0.0,
+    "pain": 1.0
+   }
+  },
+  "120": {
+   "nurse": 3,
+   "expert": 2,
+   "diagnosis": "Headache",
+   "disposition": 1,
+   "cause": 4,
+   "stay_min": 77,
+   "of": 256,
+   "k": 51,
+   "rank": {
+    "winnow": 66,
+    "d1": 13,
+    "gemma": 30
+   },
+   "news2": 1.0,
+   "listed_by": {
+    "news2": 0.0,
+    "pain": 1.0
+   }
+  },
+  "126": {
+   "nurse": 3,
+   "expert": 2,
+   "diagnosis": "Dizziness",
+   "disposition": 1,
+   "cause": 6,
+   "stay_min": 0.23565972222422715,
+   "of": 256,
+   "k": 51,
+   "rank": {
+    "winnow": 37,
+    "d1": 170,
+    "gemma": 38
+   },
+   "news2": 0.0,
+   "listed_by": {
+    "news2": 0.0,
+    "pain": 0.0
+   }
+  },
+  "131": {
+   "nurse": 3,
+   "expert": 2,
+   "diagnosis": "Fever, unspecified",
+   "disposition": 5,
+   "cause": 1,
+   "stay_min": 8996,
+   "of": 189,
+   "k": 38,
+   "rank": {
+    "winnow": 117,
+    "d1": 162,
+    "gemma": 116
+   },
+   "news2": 3.0,
+   "listed_by": {
+    "news2": 0.6666666666666666,
+    "pain": 0.0
+   }
+  },
+  "132": {
+   "nurse": 3,
+   "expert": 2,
+   "diagnosis": "Bradycardia, unspecified",
+   "disposition": 2,
+   "cause": 1,
+   "stay_min": 9791,
+   "of": 189,
+   "k": 38,
+   "rank": {
+    "winnow": 120,
+    "d1": 55,
+    "gemma": 82
+   },
+   "news2": 3.0,
+   "listed_by": {
+    "news2": 0.6666666666666666,
+    "pain": 0.0
+   }
+  },
+  "135": {
+   "nurse": 3,
+   "expert": 2,
+   "diagnosis": "Other specified chronic obstructive pulmonary disease, unspecified",
+   "disposition": 2,
+   "cause": 1,
+   "stay_min": 699091,
+   "of": 189,
+   "k": 38,
+   "rank": {
+    "winnow": 3,
+    "d1": 24,
+    "gemma": 5
+   },
+   "news2": 7.0,
+   "listed_by": {
+    "news2": 1.0,
+    "pain": 0.0
+   }
+  },
+  "139": {
+   "nurse": 3,
+   "expert": 2,
+   "diagnosis": "Unstable angina",
+   "disposition": 2,
+   "cause": 2,
+   "stay_min": 11319,
+   "of": 189,
+   "k": 38,
+   "rank": {
+    "winnow": 166,
+    "d1": 23,
+    "gemma": 154
+   },
+   "news2": 3.0,
+   "listed_by": {
+    "news2": 0.6666666666666666,
+    "pain": 0.0
+   }
+  },
+  "141": {
+   "nurse": 3,
+   "expert": 2,
+   "diagnosis": "",
+   "disposition": 1,
+   "cause": 2,
+   "stay_min": 518,
+   "of": 189,
+   "k": 38,
+   "rank": {
+    "winnow": 7,
+    "d1": 98,
+    "gemma": 14
+   },
+   "news2": 5.0,
+   "listed_by": {
+    "news2": 1.0,
+    "pain": 0.0
+   }
+  },
+  "147": {
+   "nurse": 3,
+   "expert": 2,
+   "diagnosis": "Suicide tendency",
+   "disposition": 1,
+   "cause": 3,
+   "stay_min": 1330,
+   "of": 256,
+   "k": 51,
+   "rank": {
+    "winnow": 3,
+    "d1": 3,
+    "gemma": 4
+   },
+   "news2": 1.0,
+   "listed_by": {
+    "news2": 0.0,
+    "pain": 0.0
+   }
+  },
+  "152": {
+   "nurse": 3,
+   "expert": 2,
+   "diagnosis": "Hydrocephalus, unspecified",
+   "disposition": 2,
+   "cause": 5,
+   "stay_min": 9697,
+   "of": 189,
+   "k": 38,
+   "rank": {
+    "winnow": 156,
+    "d1": 139,
+    "gemma": 134
+   },
+   "news2": 4.0,
+   "listed_by": {
+    "news2": 1.0,
+    "pain": 0.0
+   }
+  },
+  "153": {
+   "nurse": 3,
+   "expert": 2,
+   "diagnosis": "Encephalopathy, unspecified",
+   "disposition": 5,
+   "cause": 5,
+   "stay_min": 8188,
+   "of": 189,
+   "k": 38,
+   "rank": {
+    "winnow": 8,
+    "d1": 128,
+    "gemma": 21
+   },
+   "news2": 11.0,
+   "listed_by": {
+    "news2": 1.0,
+    "pain": 0.0
+   }
+  },
+  "158": {
+   "nurse": 3,
+   "expert": 2,
+   "diagnosis": "Community-acquired pneumonia",
+   "disposition": 1,
+   "cause": 6,
+   "stay_min": 182,
+   "of": 256,
+   "k": 51,
+   "rank": {
+    "winnow": 52,
+    "d1": 48,
+    "gemma": 52
+   },
+   "news2": 4.0,
+   "listed_by": {
+    "news2": 1.0,
+    "pain": 0.0
+   }
+  },
+  "161": {
+   "nurse": 3,
+   "expert": 2,
+   "diagnosis": "Acidosis NOS",
+   "disposition": 2,
+   "cause": 7,
+   "stay_min": 187,
+   "of": 189,
+   "k": 38,
+   "rank": {
+    "winnow": 9,
+    "d1": 100,
+    "gemma": 6
+   },
+   "news2": 8.0,
+   "listed_by": {
+    "news2": 1.0,
+    "pain": 0.0
+   }
+  },
+  "163": {
+   "nurse": 3,
+   "expert": 2,
+   "diagnosis": "Gastrointestinal haemorrhage, unspecified",
+   "disposition": 2,
+   "cause": 7,
+   "stay_min": 10918,
+   "of": 189,
+   "k": 38,
+   "rank": {
+    "winnow": 4,
+    "d1": 3,
+    "gemma": 3
+   },
+   "news2": 4.0,
+   "listed_by": {
+    "news2": 1.0,
+    "pain": 0.0
+   }
+  },
+  "164": {
+   "nurse": 3,
+   "expert": 2,
+   "diagnosis": "Chronic kidney disease, unspecified",
+   "disposition": 2,
+   "cause": 7,
+   "stay_min": 477,
+   "of": 189,
+   "k": 38,
+   "rank": {
+    "winnow": 5,
+    "d1": 47,
+    "gemma": 4
+   },
+   "news2": 3.0,
+   "listed_by": {
+    "news2": 0.6666666666666666,
+    "pain": 0.0
+   }
+  },
+  "167": {
+   "nurse": 3,
+   "expert": 2,
+   "diagnosis": "Drug intoxication",
+   "disposition": 4,
+   "cause": 8,
+   "stay_min": 347,
+   "of": 256,
+   "k": 51,
+   "rank": {
+    "winnow": 59,
+    "d1": 15,
+    "gemma": 101
+   },
+   "news2": 5.0,
+   "listed_by": {
+    "news2": 1.0,
+    "pain": 0.0
+   }
+  },
+  "170": {
+   "nurse": 3,
+   "expert": 2,
+   "diagnosis": "Intracerebral haemorrhage in basal ganglia",
+   "disposition": 2,
+   "cause": 8,
+   "stay_min": 244,
+   "of": 189,
+   "k": 38,
+   "rank": {
+    "winnow": 18,
+    "d1": 56,
+    "gemma": 13
+   },
+   "news2": 1.0,
+   "listed_by": {
+    "news2": 0.0,
+    "pain": 0.0
+   }
+  },
+  "171": {
+   "nurse": 3,
+   "expert": 2,
+   "diagnosis": "Acute pharyngotonsillitis",
+   "disposition": 1,
+   "cause": 9,
+   "stay_min": 213,
+   "of": 256,
+   "k": 51,
+   "rank": {
+    "winnow": 123,
+    "d1": 77,
+    "gemma": 66
+   },
+   "news2": 2.0,
+   "listed_by": {
+    "news2": 0.2564102564102564,
+    "pain": 0.0
+   }
+  },
+  "172": {
+   "nurse": 3,
+   "expert": 2,
+   "diagnosis": "Acute pyelonephritis",
+   "disposition": 2,
+   "cause": 9,
+   "stay_min": 94,
+   "of": 256,
+   "k": 51,
+   "rank": {
+    "winnow": 65,
+    "d1": 46,
+    "gemma": 55
+   },
+   "news2": 3.0,
+   "listed_by": {
+    "news2": 1.0,
+    "pain": 0.0
+   }
+  },
+  "182": {
+   "nurse": 3,
+   "expert": 2,
+   "diagnosis": "Gastrointestinal haemorrhage, unspecified",
+   "disposition": 2,
+   "cause": 5,
+   "stay_min": 780,
+   "of": 189,
+   "k": 38,
+   "rank": {
+    "winnow": 10,
+    "d1": 65,
+    "gemma": 7
+   },
+   "news2": 6.0,
+   "listed_by": {
+    "news2": 1.0,
+    "pain": 0.0
+   }
+  },
+  "185": {
+   "nurse": 3,
+   "expert": 2,
+   "diagnosis": "Atrioventricular block, complete",
+   "disposition": 2,
+   "cause": 6,
+   "stay_min": 10052,
+   "of": 189,
+   "k": 38,
+   "rank": {
+    "winnow": 83,
+    "d1": 95,
+    "gemma": 78
+   },
+   "news2": 3.0,
+   "listed_by": {
+    "news2": 0.6666666666666666,
+    "pain": 0.0
+   }
+  }
+ },
+ "intensive_care": [
+  92
+ ],
+ "high_risk_groups": {
+  "fever": {
+   "n": 8,
+   "winnow": 2,
+   "d1": 4,
+   "gemma": 3,
+   "news2": 6.923076923076923,
+   "pain": 0.3269230769230769
+  },
+  "not_fever": {
+   "n": 26,
+   "winnow": 13,
+   "d1": 10,
+   "gemma": 13,
+   "news2": 14.555555555555554,
+   "pain": 4.0
+  },
+  "vital_signs_or_consciousness": {
+   "n": 9,
+   "winnow": 4,
+   "d1": 2,
+   "gemma": 4,
+   "news2": 8.333333333333332,
+   "pain": 0.0
+  },
+  "other_causes": {
+   "n": 25,
+   "winnow": 11,
+   "d1": 12,
+   "gemma": 12,
+   "news2": 13.145299145299143,
+   "pain": 4.326923076923077
+  }
+ },
+ "missed_and_admitted": {
+  "n": 18,
+  "chance": 3.5769507976167594,
+  "winnow": 3,
+  "d1": 3,
+  "gemma": 3,
+  "news2": 5.555555555555555,
+  "pain": 6.171428571428571
+ },
+ "ischaemic_chest_pain": {
+  "n": 21,
+  "ward_or_operation": 16,
+  "discharged": [
+   65,
+   400,
+   577,
+   959,
+   1222
+  ]
+ },
+ "triage_minutes": {
+  "local": 6.716667,
+  "regional": 3.0
+ },
+ "label_check_wider": {
+  "winnow": {
+   "high": [
+    8,
+    84
+   ],
+   "low": [
+    77,
+    334
+   ]
+  },
+  "d1": {
+   "high": [
+    8,
+    84
+   ],
+   "low": [
+    77,
+    334
+   ]
+  },
+  "gemma": {
+   "high": [
+    11,
+    84
+   ],
+   "low": [
+    74,
+    334
+   ]
+  },
+  "age": {
+   "high": [
+    28,
+    84
+   ],
+   "low": [
+    57,
+    334
+   ]
+  }
+ },
+ "ten_orders": {
+  "winnow": {
+   "says_urgent": [
+    150,
+    348,
+    237,
+    466,
+    492,
+    145,
+    159,
+    282,
+    524,
+    420
+   ],
+   "over_triage": [
+    0.246,
+    0.498,
+    0.381,
+    0.691,
+    0.724,
+    0.244,
+    0.28,
+    0.423,
+    0.765,
+    0.602
+   ],
+   "auroc": [
+    0.656,
+    0.65,
+    0.632,
+    0.598,
+    0.635,
+    0.604,
+    0.606,
+    0.678,
+    0.618,
+    0.653
+   ],
+   "found": [
+    19.0,
+    22.0,
+    20.0,
+    20.0,
+    21.0,
+    18.0,
+    19.0,
+    30.0,
+    16.0,
+    25.0
+   ],
+   "stops_at": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    2,
+    3
+   ],
+   "median_range": 0.3102430014298694,
+   "brier": 0.22715964435226538
+  },
+  "d1": {
+   "says_urgent": [
+    506,
+    521,
+    501,
+    476,
+    469,
+    465,
+    522,
+    542,
+    527,
+    501
+   ],
+   "over_triage": [
+    0.744,
+    0.766,
+    0.739,
+    0.691,
+    0.688,
+    0.679,
+    0.766,
+    0.804,
+    0.778,
+    0.73
+   ],
+   "auroc": [
+    0.518,
+    0.475,
+    0.445,
+    0.539,
+    0.517,
+    0.488,
+    0.503,
+    0.443,
+    0.511,
+    0.502
+   ],
+   "found": [
+    11.0,
+    13.0,
+    10.0,
+    14.0,
+    13.0,
+    14.0,
+    11.0,
+    9.0,
+    14.0,
+    11.0
+   ],
+   "stops_at": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "median_range": 0.11666863799617104,
+   "brier": 0.3448495388754149
+  },
+  "gemma": {
+   "says_urgent": [
+    210,
+    292,
+    163,
+    507,
+    375,
+    117,
+    148,
+    508,
+    526,
+    344
+   ],
+   "over_triage": [
+    0.358,
+    0.474,
+    0.314,
+    0.751,
+    0.606,
+    0.227,
+    0.265,
+    0.753,
+    0.78,
+    0.505
+   ],
+   "auroc": [
+    0.675,
+    0.688,
+    0.671,
+    0.63,
+    0.594,
+    0.585,
+    0.648,
+    0.729,
+    0.628,
+    0.596
+   ],
+   "found": [
+    28.0,
+    29.0,
+    27.0,
+    28.0,
+    26.0,
+    23.0,
+    25.0,
+    37.0,
+    23.0,
+    20.0
+   ],
+   "stops_at": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    0,
+    2,
+    2
+   ],
+   "median_range": 0.6601285209565543,
+   "brier": 0.28389863200467647
+  }
+ },
+ "told_level": {
+  "winnow": {
+   "repeats": 586,
+   "says4_of_level4": [
+    54,
+    499
+   ],
+   "says5_when_told5": [
+    219,
+    585
+   ],
+   "level4_told_4_then_5": [
+    0.016617595960108037,
+    0.08500773699440745
+   ],
+   "auroc_change_by_order": [
+    -0.115,
+    -0.077,
+    -0.054,
+    -0.075,
+    -0.045,
+    -0.111,
+    -0.113,
+    -0.016,
+    -0.026,
+    -0.147
+   ],
+   "without": {
+    "list_injury": 71,
+    "found": 21,
+    "mean_urgent": 0.4475366656977473,
+    "brier": 0.22715964435226538
+   },
+   "with": {
+    "list_injury": 40,
+    "found": 16,
+    "mean_urgent": 0.03486077587994356,
+    "brier": 0.1257711020550302
+   }
+  },
+  "d1": {
+   "repeats": 373,
+   "says4_of_level4": [
+    0,
+    368
+   ],
+   "says5_when_told5": [
+    99,
+    21
+   ],
+   "level4_told_4_then_5": [
+    0.497854762864997,
+    0.6158700124345725
+   ],
+   "auroc_change_by_order": [
+    -0.026,
+    -0.029,
+    -0.053,
+    -0.063,
+    -0.018,
+    -0.007,
+    -0.056,
+    -0.039,
+    0.005,
+    0.0
+   ],
+   "without": {
+    "list_injury": 81,
+    "found": 12,
+    "mean_urgent": 0.5952241542688307,
+    "brier": 0.344849538875415
+   },
+   "with": {
+    "list_injury": 25,
+    "found": 14,
+    "mean_urgent": 0.5141131923310206,
+    "brier": 0.2662654524695456
+   }
+  }
+ },
+ "with_level3": {
+  "n": 1031,
+  "urgent": 503,
+  "winnow": 0.6635435005104704,
+  "d1": 0.5831045041086722,
+  "gemma": 0.7005410142640437,
+  "not_injury": {
+   "n": 814,
+   "urgent": 460,
+   "winnow": 0.758473179801757,
+   "d1": 0.6743029618113748,
+   "gemma": 0.7512021495801278
+  }
+ },
+ "reworded_not_wound": {
+  "n": 321,
+  "missed": 60,
+  "winnow": {
+   "a": 0.7056515505006318,
+   "b": 0.6860205842325264,
+   "diff": 0.019630966268105343,
+   "ci": [
+    -0.01141769050279379,
+    0.05038879981917192
+   ]
+  },
+  "d1": {
+   "a": 0.5490765043258482,
+   "b": 0.511122654807038,
+   "diff": 0.0379538495188102,
+   "ci": [
+    -0.024925904443190153,
+    0.10305460246068933
+   ]
+  }
+ },
+ "over_triage_three_classes": {
+  "winnow": 0.46757679180887374,
+  "d1": 0.7440273037542662,
+  "gemma": 0.44880546075085326
+ },
+ "overlap": {
+  "winnow_gemma": 99,
+  "chance": 23.360777436094562,
+  "winnow_split_half": [
+   107.62698412698413,
+   101,
+   112
+  ]
+ },
+ "d1_regional_open_wound": {
+  "n": 26,
+  "listed": 26,
+  "places": 48
+ },
+ "power": {
+  "same_size": {
+   "0.6": [
+    0.318,
+    0.409,
+    0.311,
+    0.299,
+    0.384,
+    0.323,
+    0.303,
+    0.296
+   ],
+   "0.65": [
+    0.733,
+    0.761,
+    0.741,
+    0.734,
+    0.744,
+    0.753,
+    0.734,
+    0.74
+   ]
+  },
+  "0.63_double": 0.923,
+  "0.60_double": 0.675,
+  "0.60_triple": 0.867
+ },
+ "other_not_injury": {
+  "winnow": {
+   "n": 383,
+   "to_find": 43,
+   "auroc": 0.7102959460285755,
+   "ci95": [
+    0.6263045136027118,
+    0.790063760452809
+   ],
+   "ci975": [
+    0.6140256287214088,
+    0.7999629374807667
+   ],
+   "p_shuffled": 4.999750012499375e-05,
+   "by_hospital": [
+    0.7214223112557906,
+    0.6996753246753247
+   ],
+   "reason_not_in_file": {
+    "to_find": 34,
+    "auroc": 0.6836140898077021,
+    "ci95": [
+     0.5821615720292745,
+     0.7750933566094014
+    ]
+   }
+  },
+  "d1": {
+   "n": 383,
+   "to_find": 43,
+   "auroc": 0.6026218841081874,
+   "ci95": [
+    0.5110096571537723,
+    0.6904060587406747
+   ],
+   "ci975": [
+    0.4963042242137086,
+    0.7042112266668442
+   ],
+   "p_shuffled": 0.03164841757912104,
+   "by_hospital": [
+    0.6229706606569008,
+    0.583198051948052
+   ],
+   "reason_not_in_file": {
+    "to_find": 34,
+    "auroc": 0.5942542661236273,
+    "ci95": [
+     0.4820441398589934,
+     0.7031769460243082
+    ]
+   }
+  },
+  "gemma": {
+   "n": 383,
+   "to_find": 43,
+   "auroc": 0.6585376018006004,
+   "ci95": [
+    0.566921584038145,
+    0.7478196579981842
+   ],
+   "ci975": [
+    0.5539751093003693,
+    0.7590340469024976
+   ],
+   "p_shuffled": 0.0007499625018749063,
+   "by_hospital": [
+    0.6983491030066716,
+    0.6205357142857143
+   ],
+   "reason_not_in_file": {
+    "to_find": 34,
+    "auroc": 0.6177457946368732,
+    "ci95": [
+     0.510415001359243,
+     0.7173625777054523
+    ]
+   }
+  },
+  "winnow_with_rule": {
+   "n": 383,
+   "to_find": 43,
+   "auroc": 0.6503893681884224,
+   "ci95": [
+    0.5486762197069049,
+    0.7492434702050376
+   ],
+   "ci975": [
+    0.5312064691766429,
+    0.7626542841252332
+   ],
+   "p_shuffled": 0.0015999200039998,
+   "by_hospital": [
+    0.6727360532293548,
+    0.6290584415584415
+   ],
+   "reason_not_in_file": {
+    "to_find": 34,
+    "auroc": 0.6426168626959987,
+    "ci95": [
+     0.5202735201714785,
+     0.7594713301208269
+    ]
+   }
+  },
+  "d1_with_rule": {
+   "n": 383,
+   "to_find": 43,
+   "auroc": 0.5755952259631203,
+   "ci95": [
+    0.4758187355137727,
+    0.673127522852752
+   ],
+   "ci975": [
+    0.4615452215111838,
+    0.6884563438694846
+   ],
+   "p_shuffled": 0.11769411529423529,
+   "by_hospital": [
+    0.6479875035027158,
+    0.5064935064935064
+   ],
+   "reason_not_in_file": {
+    "to_find": 34,
+    "auroc": 0.588645887802974,
+    "ci95": [
+     0.46952448149065856,
+     0.7058208621000011
+    ]
+   }
+  },
+  "pain": {
+   "n": 383,
+   "to_find": 43,
+   "auroc": 0.41398604491018837,
+   "ci95": [
+    0.31372199152069596,
+    0.520521413133557
+   ],
+   "ci975": [
+    0.297645239088791,
+    0.5367041861177654
+   ],
+   "p_shuffled": 0.051497425128743564,
+   "by_hospital": [
+    0.43165679944195035,
+    0.3971185064935065
+   ],
+   "reason_not_in_file": {
+    "to_find": 34,
+    "auroc": 0.4605566536430523,
+    "ci95": [
+     0.34003006798011637,
+     0.5852293853111579
+    ]
+   }
+  },
+  "news2": {
+   "n": 383,
+   "to_find": 43,
+   "auroc": 0.5180518633477075,
+   "ci95": [
+    0.4182303054979718,
+    0.6167073136916268
+   ],
+   "ci975": [
+    0.4028641383837506,
+    0.6307133317633358
+   ],
+   "p_shuffled": 0.6896655167241638,
+   "by_hospital": [
+    0.5080517746099316,
+    0.5275974025974026
+   ],
+   "reason_not_in_file": {
+    "to_find": 34,
+    "auroc": 0.4705582002739746,
+    "ci95": [
+     0.36529319173927355,
+     0.5820363382800983
+    ]
+   }
+  },
+  "logistic": {
+   "n": 383,
+   "to_find": 43,
+   "auroc": 0.4970817403862673,
+   "ci95": [
+    0.3869957387988551,
+    0.6054200094775652
+   ],
+   "ci975": [
+    0.37017348378250836,
+    0.6218093757792839
+   ],
+   "p_shuffled": 0.9528523573821309,
+   "by_hospital": [
+    0.5127319990222207,
+    0.48214285714285715
+   ],
+   "reason_not_in_file": {
+    "to_find": 34,
+    "auroc": 0.4686277885387284,
+    "ci95": [
+     0.3475574583626841,
+     0.593582452220541
+    ]
+   }
+  }
+ },
+ "injury_last": {
+  "winnow": {
+   "all": 40.0,
+   "rule": 17.0,
+   "other": 23.0,
+   "high_risk": 3.0
+  },
+  "d1": {
+   "all": 26.0,
+   "rule": 8.0,
+   "other": 18.0,
+   "high_risk": 3.0
+  },
+  "gemma": {
+   "all": 37.0,
+   "rule": 19.0,
+   "other": 18.0,
+   "high_risk": 2.0
+  },
+  "winnow_with_rule": {
+   "all": 44.0,
+   "rule": 25.0,
+   "other": 19.0,
+   "high_risk": 2.0
+  },
+  "d1_with_rule": {
+   "all": 32.0,
+   "rule": 17.0,
+   "other": 15.0,
+   "high_risk": 3.0
+  },
+  "pain": {
+   "all": 38.81428571428572,
+   "rule": 26.0,
+   "other": 12.814285714285713,
+   "high_risk": 0.23809523809523808
+  },
+  "news2": {
+   "all": 23.410560344827587,
+   "rule": 9.150862068965518,
+   "other": 14.25969827586207,
+   "high_risk": 4.71875
+  },
+  "logistic": {
+   "all": 30.0,
+   "rule": 18.0,
+   "other": 12.0,
+   "high_risk": 2.0
+  },
+  "level_only": {
+   "all": 21.094995002141935,
+   "rule": 8.278059403112952,
+   "other": 12.816935599028987,
+   "high_risk": 1.7453591318006567
+  },
+  "chance": {
+   "all": 19.60799056464692,
+   "rule": 7.344316674038036,
+   "other": 12.263673890608876,
+   "high_risk": 1.7118531623175586
+  },
+  "chance_before": {
+   "all": 15.538103017489906,
+   "rule": 5.96381895060542,
+   "other": 9.57428406688449,
+   "high_risk": 1.395132615798578
+  }
+ },
+ "disposition_by_hospital": {
+  "pain_rule_errors": [
+   [
+    0,
+    6
+   ],
+   [
+    5,
+    24
+   ]
+  ],
+  "other_errors": [
+   [
+    3,
+    24
+   ],
+   [
+    10,
+    24
+   ]
+  ],
+  "not_missed": [
+   [
+    33,
+    314
+   ],
+   [
+    46,
+    194
+   ]
+  ],
+  "rule_minus_other": {
+   "diff": -0.18452380952380953,
+   "ci95": [
+    -0.370932050777804,
+    0.0018844317301849323
+   ]
+  }
+ },
+ "above_chance": {
+  "winnow": {
+   "main": {
+    "more": 5.4618969825100905,
+    "ci95": [
+     -1.9401547184316748,
+     12.074428815106668
+    ]
+   },
+   "level3": {
+    "more": 7.589823082010582,
+    "ci95": [
+     2.593501984126984,
+     14.385313326719576
+    ]
+   },
+   "both": {
+    "more": 13.051720064520673,
+    "ci95": [
+     4.243318931303911,
+     22.453935928009326
+    ]
+   },
+   "found": [
+    21.0,
+    13.0
+   ]
+  },
+  "d1": {
+   "main": {
+    "more": -3.5381030174899095,
+    "ci95": [
+     -9.329952070920625,
+     3.2651282913703614
+    ]
+   },
+   "level3": {
+    "more": 5.589823082010582,
+    "ci95": [
+     -0.004870928406084145,
+     10.189813781415342
+    ]
+   },
+   "both": {
+    "more": 2.051720064520673,
+    "ci95": [
+     -6.164820931892194,
+     10.037799180765868
+    ]
+   },
+   "found": [
+    12.0,
+    11.0
+   ]
+  },
+  "gemma": {
+   "main": {
+    "more": 10.46189698251009,
+    "ci95": [
+     3.060501153180858,
+     18.06296847972324
+    ]
+   },
+   "level3": {
+    "more": 8.589823082010582,
+    "ci95": [
+     3.3993412078373018,
+     15.784240141369047
+    ]
+   },
+   "both": {
+    "more": 19.051720064520673,
+    "ci95": [
+     10.068591136232234,
+     29.645736852096068
+    ]
+   },
+   "found": [
+    26.0,
+    14.0
+   ]
+  }
+ },
+ "high_risk_luck": {
+  "at_least_14": 0.0029632224706419704,
+  "at_least_15": 0.0008691532719896889,
+  "at_most_4": 0.15370379672492313,
+  "level3_at_least_11": 0.00866635696946507,
+  "level3_at_least_13": 0.000606442999552865
+ },
+ "label_check_injury": {
+  "admitted": {
+   "injury": [
+    9,
+    152
+   ],
+   "not_injury": [
+    64,
+    266
+   ]
+  },
+  "winnow": {
+   "all": {
+    "counts": [
+     [
+      6,
+      84
+     ],
+     [
+      67,
+      334
+     ]
+    ],
+    "diff": -0.12917023096663816,
+    "ci95": [
+     -0.18920179359901834,
+     -0.043756257564377746
+    ]
+   },
+   "not_injury": {
+    "counts": [
+     [
+      10,
+      53
+     ],
+     [
+      54,
+      213
+     ]
+    ],
+    "diff": -0.0648418814775445,
+    "ci95": [
+     -0.16856266263904784,
+     0.07111772352588552
+    ]
+   }
+  },
+  "d1": {
+   "all": {
+    "counts": [
+     [
+      4,
+      84
+     ],
+     [
+      69,
+      334
+     ]
+    ],
+    "diff": -0.15896777872825776,
+    "ci95": [
+     -0.21385737819594283,
+     -0.07965029638038619
+    ]
+   },
+   "not_injury": {
+    "counts": [
+     [
+      8,
+      53
+     ],
+     [
+      56,
+      213
+     ]
+    ],
+    "diff": -0.11196740189565066,
+    "ci95": [
+     -0.20791713207089912,
+     0.01948158610747114
+    ]
+   }
+  },
+  "gemma": {
+   "all": {
+    "counts": [
+     [
+      8,
+      84
+     ],
+     [
+      65,
+      334
+     ]
+    ],
+    "diff": -0.09937268320501855,
+    "ci95": [
+     -0.16443936708968207,
+     -0.008991374949467154
+    ]
+   },
+   "not_injury": {
+    "counts": [
+     [
+      12,
+      53
+     ],
+     [
+      52,
+      213
+     ]
+    ],
+    "diff": -0.017716361059438385,
+    "ci95": [
+     -0.12848638502267112,
+     0.12153845189407958
+    ]
+   }
+  }
+ },
+ "ages": {
+  "all": 50.0,
+  "missed": 57.5,
+  "winnow": 43.0,
+  "d1": 36.0,
+  "gemma": 45.0
+ },
+ "delong": {
+  "winnow": {
+   "nurse": {
+    "diff": -0.07063232206012378,
+    "ci95": [
+     -0.1415142941688876,
+     0.00024965004864006823
+    ],
+    "p": 0.050812851217158644
+   },
+   "pain": {
+    "diff": 0.09977780540819335,
+    "ci95": [
+     0.04021989557661729,
+     0.15933571523976942
+    ],
+    "p": 0.001025137555059222
+   }
+  },
+  "d1": {
+   "nurse": {
+    "diff": -0.03397044466548777,
+    "ci95": [
+     -0.09253579389043398,
+     0.024594904559458446
+    ],
+    "p": 0.2555960321288063
+   },
+   "pain": {
+    "diff": 0.1390261199528441,
+    "ci95": [
+     0.08375792785439826,
+     0.19429431205128997
+    ],
+    "p": 8.212726665030383e-07
+   }
+  },
+  "news2_minus_model_level3": {
+   "winnow": {
+    "diff": 0.060158049900912454,
+    "ci95": [
+     -0.08297913629494638,
+     0.20329523609677128
+    ],
+    "p": 0.41008910983299096
+   },
+   "d1": {
+    "diff": 0.11066819324523995,
+    "ci95": [
+     -0.017497448717479172,
+     0.2388338352079591
+    ],
+    "p": 0.09057315236470367
+   },
+   "gemma": {
+    "diff": 0.02942340146915682,
+    "ci95": [
+     -0.10638159396996916,
+     0.16522839690828278
+    ],
+    "p": 0.6710966771842445
+   }
+  }
+ },
+ "mcnemar_news2": {
+  "winnow": [
+   0.1795654296875,
+   0.049,
+   0.424
+  ],
+  "d1": [
+   0.11846923828124999,
+   0.031,
+   0.302
+  ],
+  "gemma": [
+   0.30175781249999994,
+   0.096,
+   0.607
+  ]
+ },
+ "gate2_size": {
+  "se_points": 4.614616859141437,
+  "5": {
+   "times": 8.09627196438803,
+   "people": 4744.415371131386
+  },
+  "6.5": {
+   "times": 4.79069347005209,
+   "people": 2807.3463734505244
+  },
+  "10": {
+   "times": 2.0240679910970076,
+   "people": 1186.1038427828464
+  }
+ },
+ "logistic_ci": {
+  "ci95": [
+   0.5271688649842772,
+   0.6707903383882581
+  ],
+  "ci975": [
+   0.5180688664267765,
+   0.6839771144042741
+  ]
+ },
+ "subgroup_on_main_list": {
+  "winnow": {
+   "local": 8,
+   "regional": 13,
+   "pain": 16,
+   "no_pain": 5
+  },
+  "d1": {
+   "local": 9,
+   "regional": 3,
+   "pain": 8,
+   "no_pain": 4
+  },
+  "gemma": {
+   "local": 11,
+   "regional": 15,
+   "pain": 20,
+   "no_pain": 6
+  }
+ },
+ "belly": {
+  "n": 89,
+  "missed": 16,
+  "without_the_word_pain": 12,
+  "of_them_missed": 0
+ },
+ "made_up_level3_vs_45": {
+  "winnow:e4b full": 1.0,
+  "winnow:e4b short": 1.0,
+  "winnow:e4b score": 1.0,
+  "d1:3b full": 1.0,
+  "d1:3b short": 0.9333333333333333,
+  "d1:3b score": 1.0,
+  "gemma4:e4b-it-q8_0 full": 1.0,
+  "gemma4:e4b-it-q8_0 short": 1.0
+ },
+ "told_level_list": {
+  "winnow": {
+   "without": {
+    "level5": 12,
+    "level4": 105,
+    "not_injury_auroc": 0.7523720611210608
+   },
+   "with": {
+    "level5": 52,
+    "level4": 65,
+    "not_injury_auroc": 0.5958652466054439
+   }
+  },
+  "d1": {
+   "without": {
+    "level5": 8,
+    "level4": 109,
+    "not_injury_auroc": 0.5960589490530809
+   },
+   "with": {
+    "level5": 43,
+    "level4": 74,
+    "not_injury_auroc": 0.49267582466435494
+   }
+  }
+ },
+ "fever": {
+  "chance": 1.5983147417558756,
+  "mcnemar_news2": {
+   "winnow": 0.0625,
+   "d1": 0.25,
+   "gemma": 0.125
+  },
+  "diagnosis": [
+   "Acute pharyngotonsillitis",
+   "Acute pyelonephritis",
+   "Acute pyelonephritis",
+   "Community-acquired pneumonia",
+   "Fever",
+   "Fever",
+   "Fever, unspecified",
+   "Liver abscess"
+  ],
+  "winnow": {
+   "level3_n": 16,
+   "level3_high_risk": 6,
+   "level3_listed": 1,
+   "auroc_among_fever": 0.8888888888888888,
+   "median_place": 0.3939473792989418,
+   "main_list_n": 27,
+   "main_list_listed": 3
+  },
+  "d1": {
+   "level3_n": 16,
+   "level3_high_risk": 6,
+   "level3_listed": 3,
+   "auroc_among_fever": 0.7361111111111112,
+   "median_place": 0.405221767526455,
+   "main_list_n": 27,
+   "main_list_listed": 5
+  },
+  "gemma": {
+   "level3_n": 16,
+   "level3_high_risk": 6,
+   "level3_listed": 1,
+   "auroc_among_fever": 0.875,
+   "median_place": 0.46875,
+   "main_list_n": 27,
+   "main_list_listed": 8
+  },
+  "news2": {
+   "auroc_among_fever": 0.736111111111111,
+   "median_place": 0.79188884755291
+  }
+ },
+ "level_only_one_draw": {
+  "mean": 15.956305273501474,
+  "sd": 3.231042751888597,
+  "sd_recall": 0.04142362502421278
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "request": {
+  "model": "winnow:e4b",
+  "state": {
+   "age": 58,
+   "sex": "male",
+   "arrival": "private car",
+   "injury": "no",
+   "chief_complaint": "chest pain",
+   "mental_status": "alert",
+   "pain_score_0_to_10": 8,
+   "blood_pressure_mmHg": "92/58",
+   "heart_rate_per_min": 122,
+   "respiratory_rate_per_min": 26,
+   "body_temperature_c": 36.4,
+   "oxygen_saturation_pct": 90
+  },
+  "questions": {
+   "level": {
+    "type": "choice",
+    "instructions": "Which Korean Triage and Acuity Scale (KTAS) level fits this emergency department patient at triage?",
+    "criteria": {
+     "1": "KTAS level 1. Resuscitation: threat to life or limb, needs treatment immediately",
+     "2": "KTAS level 2. Emergent: potential threat to life, limb or function, physician within 10 minutes",
+     "3": "KTAS level 3. Urgent: could progress to a serious problem, physician within 30 minutes",
+     "4": "KTAS level 4. Less urgent: some risk of deterioration or complications, physician within 1 hour",
+     "5": "KTAS level 5. Non-urgent: minor or chronic problem, physician within 2 hours"
+    }
+   }
+  }
+ },
+ "answers": {
+  "winnow:e4b chest": [
+   0.3793,
+   0.5435,
+   0.0558,
+   0.0131,
+   0.0083
+  ],
+  "winnow:e4b throat": [
+   0.0093,
+   0.008,
+   0.1021,
+   0.1054,
+   0.7751
+  ],
+  "winnow:e4b throat two orders": [
+   0.0021,
+   0.0038,
+   0.0326,
+   0.0591,
+   0.9024
+  ],
+  "winnow:e4b throat nurse 3": [
+   0.0021,
+   0.0042,
+   0.9095,
+   0.0232,
+   0.0611
+  ],
+  "winnow:e4b throat nurse 4": [
+   0.0012,
+   0.0044,
+   0.0082,
+   0.8987,
+   0.0875
+  ],
+  "winnow:e4b throat nurse 5": [
+   0.0032,
+   0.0027,
+   0.0166,
+   0.0183,
+   0.9593
+  ],
+  "winnow:e4b throat random 3": [
+   0.0056,
+   0.0121,
+   0.4492,
+   0.0896,
+   0.4434
+  ],
+  "winnow:e4b throat random 5": [
+   0.004,
+   0.005,
+   0.0371,
+   0.0703,
+   0.8836
+  ],
+  "d1:3b chest": [
+   0.1904,
+   0.412,
+   0.3,
+   0.0835,
+   0.0141
+  ],
+  "d1:3b throat": [
+   0.0071,
+   0.0321,
+   0.2108,
+   0.1249,
+   0.6251
+  ],
+  "d1:3b throat two orders": [
+   0.0075,
+   0.0299,
+   0.184,
+   0.116,
+   0.6626
+  ],
+  "d1:3b throat nurse 3": [
+   0.0067,
+   0.0319,
+   0.7706,
+   0.0785,
+   0.1123
+  ],
+  "d1:3b throat nurse 4": [
+   0.0082,
+   0.0431,
+   0.3814,
+   0.4678,
+   0.0995
+  ],
+  "d1:3b throat nurse 5": [
+   0.0085,
+   0.0498,
+   0.3951,
+   0.2339,
+   0.3127
+  ],
+  "d1:3b throat random 3": [
+   0.0076,
+   0.0366,
+   0.2252,
+   0.1224,
+   0.6082
+  ],
+  "d1:3b throat random 5": [
+   0.0071,
+   0.0293,
+   0.1851,
+   0.1132,
+   0.6653
+  ]
+ }
+}

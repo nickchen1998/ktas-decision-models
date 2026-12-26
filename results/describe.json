@@ -1,0 +1,1047 @@
+{
+ "all": {
+  "n": 586,
+  "level4": 499,
+  "level5": 87,
+  "missed": 78,
+  "expert2": 7,
+  "age": [
+   50.0,
+   31.0,
+   67.0
+  ],
+  "female": 0.48293515358361777,
+  "pain": 0.6962457337883959,
+  "pain_score_if_pain": [
+   3.0,
+   3.0,
+   5.0
+  ],
+  "injury": 0.30204778156996587,
+  "ambulance": 0.18430034129692832,
+  "not_alert": 0.027303754266211604,
+  "sbp": [
+   130.0,
+   117.0,
+   148.0
+  ],
+  "hr": [
+   82.0,
+   74.0,
+   94.0
+  ],
+  "rr": [
+   20.0,
+   18.0,
+   20.0
+  ],
+  "temp": [
+   36.5,
+   36.2,
+   36.8
+  ],
+  "spo2_missing": 0.5938566552901023,
+  "news2_zero": 0.4334470989761092,
+  "news2_ge3": 0.09044368600682594,
+  "complaints": [
+   [
+    "open wound",
+    26
+   ],
+   [
+    "fever",
+    23
+   ],
+   [
+    "abd pain",
+    22
+   ],
+   [
+    "headache",
+    15
+   ],
+   [
+    "epigastric pain",
+    11
+   ],
+   [
+    "vomiting",
+    10
+   ],
+   [
+    "abd. pain",
+    8
+   ],
+   [
+    "general weakness",
+    8
+   ],
+   [
+    "urticarial rash",
+    7
+   ],
+   [
+    "facial injury",
+    7
+   ],
+   [
+    "pain, low back",
+    6
+   ],
+   [
+    "rt. flank pain",
+    6
+   ]
+  ]
+ },
+ "local": {
+  "n": 344,
+  "level4": 284,
+  "level5": 60,
+  "missed": 30,
+  "expert2": 3,
+  "age": [
+   50.0,
+   29.0,
+   66.0
+  ],
+  "female": 0.45348837209302323,
+  "pain": 0.6598837209302325,
+  "pain_score_if_pain": [
+   3.0,
+   3.0,
+   5.0
+  ],
+  "injury": 0.3081395348837209,
+  "ambulance": 0.1744186046511628,
+  "not_alert": 0.040697674418604654,
+  "sbp": [
+   139.0,
+   123.75,
+   155.0
+  ],
+  "hr": [
+   85.0,
+   74.0,
+   96.0
+  ],
+  "rr": [
+   19.0,
+   18.0,
+   20.0
+  ],
+  "temp": [
+   36.55,
+   36.2,
+   36.9
+  ],
+  "spo2_missing": 1.0,
+  "news2_zero": 0.49127906976744184,
+  "news2_ge3": 0.07267441860465117,
+  "complaints": [
+   [
+    "abd pain",
+    16
+   ],
+   [
+    "vomiting",
+    10
+   ],
+   [
+    "headache",
+    8
+   ],
+   [
+    "fever",
+    7
+   ],
+   [
+    "general weakness",
+    7
+   ],
+   [
+    "facial injury",
+    7
+   ],
+   [
+    "epigastric pain",
+    6
+   ],
+   [
+    "pain, low back",
+    6
+   ],
+   [
+    "ankle injury",
+    6
+   ],
+   [
+    "distension, abd",
+    5
+   ],
+   [
+    "urticarial rash",
+    5
+   ],
+   [
+    "lbp - low back pain",
+    4
+   ]
+  ]
+ },
+ "regional": {
+  "n": 242,
+  "level4": 215,
+  "level5": 27,
+  "missed": 48,
+  "expert2": 4,
+  "age": [
+   51.0,
+   35.0,
+   68.75
+  ],
+  "female": 0.5247933884297521,
+  "pain": 0.7479338842975206,
+  "pain_score_if_pain": [
+   3.0,
+   3.0,
+   4.0
+  ],
+  "injury": 0.29338842975206614,
+  "ambulance": 0.19834710743801653,
+  "not_alert": 0.008264462809917356,
+  "sbp": [
+   120.0,
+   110.0,
+   130.0
+  ],
+  "hr": [
+   80.0,
+   74.0,
+   90.0
+  ],
+  "rr": [
+   20.0,
+   20.0,
+   20.0
+  ],
+  "temp": [
+   36.4,
+   36.2,
+   36.6
+  ],
+  "spo2_missing": 0.01652892561983471,
+  "news2_zero": 0.3512396694214876,
+  "news2_ge3": 0.11570247933884298,
+  "complaints": [
+   [
+    "open wound",
+    26
+   ],
+   [
+    "fever",
+    16
+   ],
+   [
+    "abd. pain",
+    8
+   ],
+   [
+    "headache",
+    7
+   ],
+   [
+    "abd pain",
+    6
+   ],
+   [
+    "ocular pain, rt.",
+    6
+   ],
+   [
+    "epigastric pain",
+    5
+   ],
+   [
+    "rt. flank pain",
+    5
+   ],
+   [
+    "h-headache",
+    5
+   ],
+   [
+    "ocular pain, lt.",
+    5
+   ],
+   [
+    "upper abdominal pain",
+    4
+   ],
+   [
+    "lt flank pain",
+    4
+   ]
+  ]
+ },
+ "missed": {
+  "n": 78,
+  "level4": 69,
+  "level5": 9,
+  "missed": 78,
+  "expert2": 7,
+  "age": [
+   57.5,
+   32.0,
+   73.0
+  ],
+  "female": 0.6025641025641025,
+  "pain": 0.6666666666666666,
+  "pain_score_if_pain": [
+   5.0,
+   4.0,
+   6.0
+  ],
+  "injury": 0.11538461538461539,
+  "ambulance": 0.2948717948717949,
+  "not_alert": 0.05128205128205128,
+  "sbp": [
+   120.0,
+   110.0,
+   140.0
+  ],
+  "hr": [
+   80.0,
+   74.0,
+   90.0
+  ],
+  "rr": [
+   20.0,
+   20.0,
+   20.0
+  ],
+  "temp": [
+   36.5,
+   36.2,
+   36.8
+  ],
+  "spo2_missing": 0.3974358974358974,
+  "news2_zero": 0.46153846153846156,
+  "news2_ge3": 0.1794871794871795,
+  "complaints": [
+   [
+    "fever",
+    4
+   ],
+   [
+    "epigastric pain",
+    4
+   ],
+   [
+    "abd pain",
+    3
+   ],
+   [
+    "vomiting",
+    3
+   ],
+   [
+    "headache",
+    3
+   ],
+   [
+    "pain, low back",
+    3
+   ],
+   [
+    "general weakness",
+    3
+   ],
+   [
+    "dizziness",
+    3
+   ],
+   [
+    "acute epigastric pain",
+    2
+   ],
+   [
+    "upper abdominal pain",
+    2
+   ],
+   [
+    "rt. flank pain",
+    2
+   ],
+   [
+    "lt flank pain",
+    2
+   ]
+  ]
+ },
+ "not_missed": {
+  "n": 508,
+  "level4": 430,
+  "level5": 78,
+  "missed": 0,
+  "expert2": 0,
+  "age": [
+   49.5,
+   31.0,
+   66.0
+  ],
+  "female": 0.4645669291338583,
+  "pain": 0.7007874015748031,
+  "pain_score_if_pain": [
+   3.0,
+   3.0,
+   4.0
+  ],
+  "injury": 0.33070866141732286,
+  "ambulance": 0.1673228346456693,
+  "not_alert": 0.023622047244094488,
+  "sbp": [
+   130.0,
+   118.0,
+   149.0
+  ],
+  "hr": [
+   82.0,
+   74.0,
+   94.25
+  ],
+  "rr": [
+   20.0,
+   18.0,
+   20.0
+  ],
+  "temp": [
+   36.5,
+   36.2,
+   36.8
+  ],
+  "spo2_missing": 0.6240157480314961,
+  "news2_zero": 0.42913385826771655,
+  "news2_ge3": 0.07677165354330709,
+  "complaints": [
+   [
+    "open wound",
+    26
+   ],
+   [
+    "abd pain",
+    19
+   ],
+   [
+    "fever",
+    19
+   ],
+   [
+    "headache",
+    12
+   ],
+   [
+    "urticarial rash",
+    7
+   ],
+   [
+    "epigastric pain",
+    7
+   ],
+   [
+    "vomiting",
+    7
+   ],
+   [
+    "abd. pain",
+    7
+   ],
+   [
+    "facial injury",
+    7
+   ],
+   [
+    "ankle injury",
+    6
+   ],
+   [
+    "abdomen pain",
+    6
+   ],
+   [
+    "ocular pain, rt.",
+    6
+   ]
+  ]
+ },
+ "news2_counts": {
+  "0": 254,
+  "1": 180,
+  "2": 99,
+  "3": 31,
+  "4": 17,
+  "5": 4,
+  "6": 1
+ },
+ "error_group_of_missed": {
+  "2": 21,
+  "8": 5,
+  "5": 4,
+  "1": 5,
+  "7": 2,
+  "3": 5,
+  "4": 30,
+  "9": 3,
+  "6": 3
+ },
+ "lists": {
+  "k": 117,
+  "both": 63,
+  "found_both": 6,
+  "found_only_winnow": 15,
+  "found_only_d1": 6,
+  "found_neither": 51
+ },
+ "list_makeup": {
+  "winnow": {
+   "level5": 12,
+   "pain": 0.7521367521367521,
+   "pain7": 0.11965811965811966,
+   "news2_ge1": 0.6068376068376068,
+   "ambulance": 0.15384615384615385,
+   "age_median": 43.0,
+   "complaints": [
+    [
+     "open wound",
+     15
+    ],
+    [
+     "facial injury",
+     5
+    ],
+    [
+     "ocular pain, lt.",
+     3
+    ],
+    [
+     "head trauma",
+     3
+    ],
+    [
+     "urticarial rash",
+     2
+    ],
+    [
+     "rt. flank pain",
+     2
+    ],
+    [
+     "lt flank pain",
+     2
+    ],
+    [
+     "both leg pain",
+     2
+    ],
+    [
+     "general weakness",
+     2
+    ],
+    [
+     "fever & chill",
+     2
+    ],
+    [
+     "fb in eye",
+     2
+    ],
+    [
+     "blurred vision",
+     2
+    ]
+   ]
+  },
+  "d1": {
+   "level5": 8,
+   "pain": 0.7008547008547008,
+   "pain7": 0.03418803418803419,
+   "news2_ge1": 0.6068376068376068,
+   "ambulance": 0.1794871794871795,
+   "age_median": 36.0,
+   "complaints": [
+    [
+     "open wound",
+     26
+    ],
+    [
+     "facial injury",
+     6
+    ],
+    [
+     "fever",
+     4
+    ],
+    [
+     "head trauma",
+     3
+    ],
+    [
+     "vomiting",
+     2
+    ],
+    [
+     "acute epigastric pain",
+     2
+    ],
+    [
+     "arm injury",
+     2
+    ],
+    [
+     "fb in eye",
+     2
+    ],
+    [
+     "blurred vision",
+     2
+    ],
+    [
+     "laceration, chin",
+     2
+    ],
+    [
+     "pain, chest",
+     2
+    ],
+    [
+     "ant. chest pain",
+     2
+    ]
+   ]
+  }
+ },
+ "missed_never_found": [
+  {
+   "complaint": "palpitation",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 2,
+   "news2": 1,
+   "cause": 8
+  },
+  {
+   "complaint": "abd pain",
+   "nurse": 4,
+   "expert": 2,
+   "pain": 3,
+   "news2": 4,
+   "cause": 5
+  },
+  {
+   "complaint": "fever",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 3,
+   "news2": 1,
+   "cause": 1
+  },
+  {
+   "complaint": "watery diarrhea",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 4,
+   "news2": 1,
+   "cause": 2
+  },
+  {
+   "complaint": "abd pain",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 4,
+   "news2": 0,
+   "cause": 2
+  },
+  {
+   "complaint": "epigastric pain",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 4,
+   "news2": 0,
+   "cause": 2
+  },
+  {
+   "complaint": "epigastric pain",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 4,
+   "news2": 3,
+   "cause": 2
+  },
+  {
+   "complaint": "V - vomiting",
+   "nurse": 5,
+   "expert": 3,
+   "pain": 4,
+   "news2": 2,
+   "cause": 3
+  },
+  {
+   "complaint": "HA - Headache",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 4,
+   "news2": 2,
+   "cause": 4
+  },
+  {
+   "complaint": "both eye pain",
+   "nurse": 5,
+   "expert": 3,
+   "pain": 4,
+   "news2": 1,
+   "cause": 4
+  },
+  {
+   "complaint": "upper abdominal pain",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 4,
+   "news2": 0,
+   "cause": 4
+  },
+  {
+   "complaint": "headache",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 4,
+   "news2": 0,
+   "cause": 4
+  },
+  {
+   "complaint": "epigastric pain",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 4,
+   "news2": 3,
+   "cause": 4
+  },
+  {
+   "complaint": "epigastric pain",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 4,
+   "news2": 0,
+   "cause": 4
+  },
+  {
+   "complaint": "fever",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 4,
+   "news2": 0,
+   "cause": 4
+  },
+  {
+   "complaint": "pain, low back",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 4,
+   "news2": 0,
+   "cause": 9
+  },
+  {
+   "complaint": "Low Back Pain, Undetermined",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 4,
+   "news2": 1,
+   "cause": 9
+  },
+  {
+   "complaint": "pain, low back",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 5,
+   "news2": 0,
+   "cause": 2
+  },
+  {
+   "complaint": "hematuria",
+   "nurse": 5,
+   "expert": 3,
+   "pain": 5,
+   "news2": 0,
+   "cause": 2
+  },
+  {
+   "complaint": "pain, back",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 5,
+   "news2": 0,
+   "cause": 2
+  },
+  {
+   "complaint": "both wrist pain",
+   "nurse": 4,
+   "expert": 2,
+   "pain": 5,
+   "news2": 2,
+   "cause": 3
+  },
+  {
+   "complaint": "right upper abdominal pain",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 5,
+   "news2": 2,
+   "cause": 4
+  },
+  {
+   "complaint": "pain, low back",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 5,
+   "news2": 0,
+   "cause": 4
+  },
+  {
+   "complaint": "pain, abdominal",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 5,
+   "news2": 0,
+   "cause": 4
+  },
+  {
+   "complaint": "acute epigastric pain",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 5,
+   "news2": 0,
+   "cause": 4
+  },
+  {
+   "complaint": "Abd. pain",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 5,
+   "news2": 0,
+   "cause": 4
+  },
+  {
+   "complaint": "headache",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 6,
+   "news2": 3,
+   "cause": 4
+  },
+  {
+   "complaint": "rt flank pain",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 6,
+   "news2": 0,
+   "cause": 4
+  },
+  {
+   "complaint": "Lt flank pain",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 6,
+   "news2": 2,
+   "cause": 4
+  },
+  {
+   "complaint": "vomiting",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 0,
+   "news2": 3,
+   "cause": 2
+  },
+  {
+   "complaint": "syncope",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 0,
+   "news2": 0,
+   "cause": 5
+  },
+  {
+   "complaint": "dyspnea",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 0,
+   "news2": 0,
+   "cause": 1
+  },
+  {
+   "complaint": "fever",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 0,
+   "news2": 3,
+   "cause": 1
+  },
+  {
+   "complaint": "general weakness",
+   "nurse": 5,
+   "expert": 3,
+   "pain": 0,
+   "news2": 2,
+   "cause": 2
+  },
+  {
+   "complaint": "vomiting",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 0,
+   "news2": 0,
+   "cause": 2
+  },
+  {
+   "complaint": "dizziness",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 0,
+   "news2": 0,
+   "cause": 2
+  },
+  {
+   "complaint": "dizziness",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 0,
+   "news2": 0,
+   "cause": 2
+  },
+  {
+   "complaint": "low Hb",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 0,
+   "news2": 4,
+   "cause": 2
+  },
+  {
+   "complaint": "chest palpitation",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 0,
+   "news2": 1,
+   "cause": 3
+  },
+  {
+   "complaint": "general weakness",
+   "nurse": 5,
+   "expert": 3,
+   "pain": 0,
+   "news2": 0,
+   "cause": 3
+  },
+  {
+   "complaint": "acute delirium",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 0,
+   "news2": 2,
+   "cause": 5
+  },
+  {
+   "complaint": "dyspnea",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 0,
+   "news2": 3,
+   "cause": 6
+  },
+  {
+   "complaint": "Amnesia",
+   "nurse": 4,
+   "expert": 2,
+   "pain": 0,
+   "news2": 2,
+   "cause": 8
+  },
+  {
+   "complaint": "limb paresthesia",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 0,
+   "news2": 0,
+   "cause": 8
+  },
+  {
+   "complaint": "generalized urticaria",
+   "nurse": 5,
+   "expert": 3,
+   "pain": 0,
+   "news2": 2,
+   "cause": 2
+  },
+  {
+   "complaint": "headache",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 4,
+   "news2": 1,
+   "cause": 4
+  },
+  {
+   "complaint": "upper abdominal pain",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 5,
+   "news2": 0,
+   "cause": 9
+  },
+  {
+   "complaint": "erection, penile",
+   "nurse": 5,
+   "expert": 2,
+   "pain": 0,
+   "news2": 0,
+   "cause": 2
+  },
+  {
+   "complaint": "dysarthria",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 0,
+   "news2": 3,
+   "cause": 5
+  },
+  {
+   "complaint": "PPROM",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 0,
+   "news2": 1,
+   "cause": 6
+  },
+  {
+   "complaint": "Facial Palsy",
+   "nurse": 4,
+   "expert": 3,
+   "pain": 0,
+   "news2": 2,
+   "cause": 8
+  }
+ ],
+ "workload": {
+  "local": {
+   "visits_per_day": 109.58904109589041,
+   "main_per_day": 11.07122084277663,
+   "level3_per_day": 8.18307627509577,
+   "both_per_8h_shift": 6.418099039290799
+  },
+  "regional": {
+   "visits_per_day": 123.28767123287672,
+   "main_per_day": 10.220739584072682,
+   "level3_per_day": 8.091418837390872,
+   "both_per_8h_shift": 6.104052807154518
+  }
+ }
+}
