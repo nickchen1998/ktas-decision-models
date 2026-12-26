@@ -67,6 +67,7 @@ uv run --with-requirements protocol/requirements.txt python src/test_stats.py
 
 - 這是研究用的程式，不能拿來判斷真實病患有多急。
 - `src/`、`protocol/` 和 `data/` 在模型讀到真實病歷以前就封存了，動到任何一個檔案，`freeze.py check` 都會列出來。想試別的做法，請另外開資料夾。
+- 封存的計畫照學位論文的格式寫，所以提到口試。這是筆者個人的研究，不是學位論文。
 - `protocol/cases30.json` 的 30 位病患是虛構的，級數依公開的 CTAS 手冊擬定，沒有經過具備 KTAS 資格的人確認。
 - 這裡沒有放模型權重，請自行下載並遵守各模型的授權。
 

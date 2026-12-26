@@ -200,7 +200,7 @@ central = col(A, lambda r: bool(re.search(r"abd|epigast|[rl][lu]q|back|flank|hea
 R["central_pain4"] = {"n": int(central.sum()), "missed": int((central & pos).sum()), "rule_errors": int((central & rule).sum()), "expert_level_2": int((central & (exp <= 2)).sum()), "all_pain4": int((pain >= 4).sum()), "all_pain4_missed": int(((pain >= 4) & pos).sum()),
                       "by_hospital": {n: {"n": int((central & (hosp == h)).sum()), "missed": int((central & pos & (hosp == h)).sum())} for n, h in (("local", False), ("regional", True))},
                       "listed": {k: int((in_list(s, hosp) & central).sum()) for k, s in {**S, **told_, "pain": level_first(pain, level)}.items()}}
-# 以下是指導教授審第四、五章以後補算的
+# 以下是第四、五章審稿以後補算的。審稿人都是 AI 代理
 # 十四、兩家急診漏掉的比率，扣掉疼痛規則的錯誤以後差多少
 R["by_hospital"] = {n: {"n": int((hosp == h).sum()), "missed": int((pos & (hosp == h)).sum()), "pain_rule": int((rule & (hosp == h)).sum()), "rate": float(pos[hosp == h].mean()), "rate_without_pain_rule": float(other[hosp == h].mean())} for n, h in (("local", False), ("regional", True))}
 # 十五、RQ3 的差距換一組亂數重抽，信賴區間會不會碰到 0（封存的種子以外，再換 60 個種子各抽一萬次）
@@ -288,7 +288,7 @@ for m, f in MODELS.items():
 R["pain4_vs_35_percent"] = {n: {"pain4up": int(((pain >= 4) & (hosp == h)).sum()), "list_35": top_k((hosp == h).sum(), .35)} for n, h in (("local", False), ("regional", True))}
 # 二十七之三、結語那位病患的對照：第 3 級、胸口不適的 16 人，各排第幾
 R["chest_level3"] = [{"id": r["id"], "age": r["age"], "sex": r["sex"], "expert": r["expert"], "of": int((hosp3 == hosp3[i]).sum())} | {k: int((S3[k][hosp3 == hosp3[i]] > S3[k][i]).sum()) + 1 for k in S3} for i, r in enumerate(C) if re.search(r"chest", r["complaint"].lower())]
-# 以下是急診護理教授審全文以後補算的。急診診斷、停留時間和檢傷花費的時間取自原始檔，不曾交給模型
+# 以下是第一輪全文審稿（急診護理角度，AI 代理）以後補算的。急診診斷、停留時間和檢傷花費的時間取自原始檔，不曾交給模型
 import openpyxl
 sheet = openpyxl.load_workbook(os.path.join(H, "data", "plos", "pone.0216972.s001.xlsx"), read_only=True, data_only=True).worksheets[0].iter_rows(values_only=True)
 names = [h.strip() for h in next(sheet)]
@@ -329,7 +329,7 @@ R["label_check_wider"] = {}
 for k, s in {**S, "age": age}.items():
     top = in_list(s[agree], hosp[agree])
     R["label_check_wider"][k] = {"high": [int(wide_bad[agree][top].sum()), int(top.sum())], "low": [int(wide_bad[agree][~top].sum()), int((~top).sum())]}
-# 以下是人工智慧教授審全文以後補算的
+# 以下是第一輪全文審稿（人工智慧角度，AI 代理）以後補算的
 from itertools import combinations
 from analyse import GEMMA
 from questions import level_probs
@@ -408,7 +408,7 @@ with ThreadPoolExecutor(6) as pool:
     jobs = [(a, 1, s) for a in (.60, .65) for s in range(8)] + [(.63, 2, 20), (.60, 2, 20), (.60, 3, 20)]
     got = dict(zip(jobs, pool.map(lambda j: round(chance_two_gates(*j), 3), jobs)))
 R["power"] = {"same_size": {str(a): [got[(a, 1, s)] for s in range(8)] for a in (.60, .65)}, "0.63_double": got[(.63, 2, 20)], "0.60_double": got[(.60, 2, 20)], "0.60_triple": got[(.60, 3, 20)]}
-# 以下是生物統計教授審全文以後補算的
+# 以下是第一輪全文審稿（生物統計角度，AI 代理）以後補算的
 from scipy.stats import binomtest, hypergeom, norm
 rng_ = lambda i=0: np.random.default_rng(SEED + i)
 
@@ -533,7 +533,7 @@ R["belly"] = {"n": int(belly.sum()), "missed": int((belly & pos).sum()), "withou
 made = json.load(open(os.path.join(H, "protocol", "check30_result.json"), encoding="utf-8"))["probs"]
 ktas = np.array([x["ktas"] for x in json.load(open(os.path.join(H, "protocol", "cases30.json"), encoding="utf-8"))])
 R["made_up_level3_vs_45"] = {k: strat_auc(np.array(p)[ktas >= 3][:, :3].sum(1), ktas[ktas >= 3] == 3, np.zeros(int((ktas >= 3).sum()))) for k, p in made.items()}
-# 以下是急診護理和生物統計兩位教授複查時補算的
+# 以下是兩位 AI 代理（急診護理、生物統計角度）複查時補算的
 # 五十六、告訴模型護理師的級數以後，名單上第 5 級的人變成幾位；不是外傷的 409 人還排不排得好
 R["told_level_list"] = {}
 for m, o in O.items():
